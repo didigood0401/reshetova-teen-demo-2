@@ -153,7 +153,7 @@ nav a:hover{opacity:1}nav a:hover:after{transform:scaleX(1);transform-origin:lef
 .ed p{font-size:15px;line-height:1.4}
 
 /* галерея */
-.gal{padding:100px 0 30px;overflow:hidden}
+.gal{padding:30px 0 50px;overflow:hidden}
 .track{display:flex;gap:26px;width:max-content;animation:mq 70s linear infinite;align-items:center;padding:20px 0}
 .gal:hover .track{animation-play-state:paused}
 .track .frame{flex:none;width:300px;padding:8px;border-radius:26px}
@@ -177,6 +177,10 @@ nav a:hover{opacity:1}nav a:hover:after{transform:scaleX(1);transform-origin:lef
 .word span{display:inline-block;transform:translateY(100%);transition:transform 1s var(--ease)}
 .word.in span{transform:none}
 .demo-note{position:fixed;left:14px;bottom:14px;z-index:60;font-size:12px;background:rgba(255,250,242,.85);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;border:1px solid rgba(42,26,18,.1)}
+.ribbon{height:220px;margin:-40px 0 -30px;position:relative;z-index:3;pointer-events:none}
+.ribbon svg{width:100%;height:100%;overflow:visible}
+.ribbon .band{fill:none;stroke-width:74;stroke-linecap:round}
+.ribbon text{font-family:Unbounded;font-weight:700;font-size:28px;text-transform:uppercase}
 .lazy-sec{content-visibility:auto;contain-intrinsic-size:auto 900px}
 
 @media (max-width:980px){
@@ -196,6 +200,7 @@ nav a:hover{opacity:1}nav a:hover:after{transform:scaleX(1);transform-origin:lef
   .contact .h2{font-size:clamp(22px,6.9vw,36px)}
   .hero h1{font-size:clamp(34px,10.5vw,48px)}
   .demo-note{display:none}
+  .ribbon{height:170px;margin:-20px 0 -10px;overflow:hidden}.ribbon svg{width:300%;margin-left:-100%}.ribbon text{font-size:32px}.ribbon .band{stroke-width:84}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
@@ -248,6 +253,7 @@ nav a:hover{opacity:1}nav a:hover:after{transform:scaleX(1);transform-origin:lef
   </div>
 </section>
 
+<div class="ribbon" aria-hidden="true"><svg viewBox="0 0 1440 220" preserveAspectRatio="none"><path id="rb1" class="band" style="stroke:var(--orange)" d="M-60 150 C 260 30, 520 210, 780 115 S 1240 20, 1520 110"/><text dy="10" style="fill:#2a1a12"><textPath class="rbt" data-dir="1" href="#rb1">педагогика ✦ психология ✦ нейропсихология ✦ живая практика ✦ педагогика ✦ психология ✦ нейропсихология ✦ живая практика ✦ педагогика ✦ психология ✦ нейропсихология ✦ живая практика ✦ педагогика ✦ психология ✦ нейропсихология ✦ живая практика ✦ педагогика ✦ психология ✦ нейропсихология ✦ живая практика ✦ педагогика ✦ психология ✦ нейропсихология ✦ живая практика ✦ </textPath></text></svg></div>
 <!-- 3. МЕТОДОЛОГ -->
 <section class="panel choc clipin" id="method">
   <div class="wrap method-grid">
@@ -294,6 +300,7 @@ nav a:hover{opacity:1}nav a:hover:after{transform:scaleX(1);transform-origin:lef
   </div>
 </section>
 
+<div class="ribbon" aria-hidden="true"><svg viewBox="0 0 1440 220" preserveAspectRatio="none"><path id="rb2" class="band" style="stroke:var(--purple)" d="M-60 80 C 300 200, 560 30, 840 120 S 1260 200, 1520 70"/><text dy="10" style="fill:#fffaf2"><textPath class="rbt" data-dir="-1" href="#rb2">внимание ✦ память ✦ моторика ✦ речь ✦ воображение ✦ мышление ✦ внимание ✦ память ✦ моторика ✦ речь ✦ воображение ✦ мышление ✦ внимание ✦ память ✦ моторика ✦ речь ✦ воображение ✦ мышление ✦ внимание ✦ память ✦ моторика ✦ речь ✦ воображение ✦ мышление ✦ внимание ✦ память ✦ моторика ✦ речь ✦ воображение ✦ мышление ✦ внимание ✦ память ✦ моторика ✦ речь ✦ воображение ✦ мышление ✦ </textPath></text></svg></div>
 <!-- 5. ЗАНЯТИЯ -->
 <section class="zan" id="zan">
   <div class="wrap">
@@ -333,8 +340,16 @@ nav a:hover{opacity:1}nav a:hover:after{transform:scaleX(1);transform-origin:lef
   </div>
 </section>
 
+<!-- галерея -->
+<section class="gal lazy-sec" aria-label="Фото с занятий">
+  <div class="track" id="track">
+    <div class="frame"><img src="img/p00-480.webp" srcset="img/p00-480.webp 480w, img/p00-960.webp 706w" sizes="300px" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/d3-480.webp" srcset="img/d3-480.webp 480w, img/d3-960.webp 920w" sizes="300px" width="480" height="290" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p03-480.webp" srcset="img/p03-480.webp 480w, img/p03-960.webp 704w" sizes="300px" width="480" height="406" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p06-480.webp" srcset="img/p06-480.webp 480w, img/p06-960.webp 706w" sizes="300px" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/d4-480.webp" srcset="img/d4-480.webp 480w, img/d4-960.webp 920w" sizes="300px" width="480" height="292" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p09-480.webp" srcset="img/p09-480.webp 480w, img/p09-960.webp 704w" sizes="300px" width="480" height="406" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p02-480.webp" srcset="img/p02-480.webp 480w, img/p02-960.webp 706w" sizes="300px" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/d2-480.webp" srcset="img/d2-480.webp 480w, img/d2-960.webp 920w" sizes="300px" width="480" height="285" alt="" decoding="async" loading="lazy"></div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><svg viewBox="0 0 1440 220" preserveAspectRatio="none"><path id="rb3" class="band" style="stroke:var(--green)" d="M-60 140 C 240 40, 560 200, 860 100 S 1280 30, 1520 130"/><text dy="10" style="fill:#fffaf2"><textPath class="rbt" data-dir="1" href="#rb3">через игру ✦ в удовольствие ✦ без скуки и зубрёжки ✦ с живым интересом ✦ через игру ✦ в удовольствие ✦ без скуки и зубрёжки ✦ с живым интересом ✦ через игру ✦ в удовольствие ✦ без скуки и зубрёжки ✦ с живым интересом ✦ через игру ✦ в удовольствие ✦ без скуки и зубрёжки ✦ с живым интересом ✦ через игру ✦ в удовольствие ✦ без скуки и зубрёжки ✦ с живым интересом ✦ через игру ✦ в удовольствие ✦ без скуки и зубрёжки ✦ с живым интересом ✦ </textPath></text></svg></div>
 <!-- 6. ОБРАЗОВАНИЕ -->
-<section style="padding:110px 0 20px" id="edu" class="lazy-sec">
+<section style="padding:70px 0 20px" id="edu" class="lazy-sec">
   <div class="wrap">
     <h2 class="d h2 rvh"><span class="ln"><span>Образо<span class="o">вание</span></span></span></h2>
     <div class="edu">
@@ -343,13 +358,6 @@ nav a:hover{opacity:1}nav a:hover:after{transform:scaleX(1);transform-origin:lef
       <div class="ed rv" style="background:var(--blue);color:#fff"><span class="y" data-count="2025">2025</span><p>Дополнительная профессиональная программа повышения квалификации «Нейропсихология детского возраста»</p></div>
       <div class="ed rv" style="background:var(--purple);color:#fff"><span class="y" data-count="2026">2026</span><p>Дополнительная профессиональная программа повышения квалификации «Педагогический дизайн учебного курса», Сколково образование</p></div>
     </div>
-  </div>
-</section>
-
-<!-- галерея -->
-<section class="gal lazy-sec" aria-label="Фото с занятий">
-  <div class="track" id="track">
-    <div class="frame"><img src="img/p00-480.webp" srcset="img/p00-480.webp 480w, img/p00-960.webp 706w" sizes="300px" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/d3-480.webp" srcset="img/d3-480.webp 480w, img/d3-960.webp 920w" sizes="300px" width="480" height="290" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p03-480.webp" srcset="img/p03-480.webp 480w, img/p03-960.webp 704w" sizes="300px" width="480" height="406" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p06-480.webp" srcset="img/p06-480.webp 480w, img/p06-960.webp 706w" sizes="300px" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/d4-480.webp" srcset="img/d4-480.webp 480w, img/d4-960.webp 920w" sizes="300px" width="480" height="292" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p09-480.webp" srcset="img/p09-480.webp 480w, img/p09-960.webp 704w" sizes="300px" width="480" height="406" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p02-480.webp" srcset="img/p02-480.webp 480w, img/p02-960.webp 706w" sizes="300px" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/d2-480.webp" srcset="img/d2-480.webp 480w, img/d2-960.webp 920w" sizes="300px" width="480" height="285" alt="" decoding="async" loading="lazy"></div>
   </div>
 </section>
 
@@ -424,6 +432,8 @@ function frame(){tick=0;const y=scrollY,vh=innerHeight;hdr.classList.toggle('hid
 }
 addEventListener('scroll',()=>{if(!tick){tick=1;requestAnimationFrame(frame)}},{passive:true});frame();
 if(!rm&&matchMedia('(pointer:fine)').matches){const rs=$$('.sray');addEventListener('mousemove',e=>{if(!stage.classList.contains('go'))return;const x=e.clientX/innerWidth-.5;rs.forEach(r=>{r.style.transitionDuration='.6s';r.style.transform=`rotate(calc(var(--a) + ${x*6}deg)) scaleY(1)`})},{passive:true})}
+const rbts=$$('.rbt').map(t=>({t,per:0,dir:+t.dataset.dir}));
+const rt0=performance.now();(function rl(now){const sh=(now-rt0)*.04+scrollY*.3;rbts.forEach(o=>{if(!o.per)o.per=o.t.getComputedTextLength()/6;if(o.per){const v=sh%o.per;o.t.setAttribute('startOffset',(o.dir>0?-v:v-o.per).toFixed(1))}});if(!rm)requestAnimationFrame(rl)})(rt0);
 const tr=$('#track');tr.innerHTML+=tr.innerHTML;
 })();
 </script>

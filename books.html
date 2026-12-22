@@ -153,7 +153,7 @@ nav a:hover{opacity:1}nav a:hover:after{transform:scaleX(1);transform-origin:lef
 .ed p{font-size:15px;line-height:1.4}
 
 /* галерея */
-.gal{padding:100px 0 30px;overflow:hidden}
+.gal{padding:30px 0 50px;overflow:hidden}
 .track{display:flex;gap:26px;width:max-content;animation:mq 70s linear infinite;align-items:center;padding:20px 0}
 .gal:hover .track{animation-play-state:paused}
 .track .frame{flex:none;width:300px;padding:8px;border-radius:26px}
@@ -177,6 +177,10 @@ nav a:hover{opacity:1}nav a:hover:after{transform:scaleX(1);transform-origin:lef
 .word span{display:inline-block;transform:translateY(100%);transition:transform 1s var(--ease)}
 .word.in span{transform:none}
 .demo-note{position:fixed;left:14px;bottom:14px;z-index:60;font-size:12px;background:rgba(255,250,242,.85);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;border:1px solid rgba(42,26,18,.1)}
+.ribbon{height:220px;margin:-40px 0 -30px;position:relative;z-index:3;pointer-events:none}
+.ribbon svg{width:100%;height:100%;overflow:visible}
+.ribbon .band{fill:none;stroke-width:74;stroke-linecap:round}
+.ribbon text{font-family:Unbounded;font-weight:700;font-size:28px;text-transform:uppercase}
 .lazy-sec{content-visibility:auto;contain-intrinsic-size:auto 900px}
 
 @media (max-width:980px){
@@ -196,6 +200,7 @@ nav a:hover{opacity:1}nav a:hover:after{transform:scaleX(1);transform-origin:lef
   .contact .h2{font-size:clamp(22px,6.9vw,36px)}
   .hero h1{font-size:clamp(34px,10.5vw,48px)}
   .demo-note{display:none}
+  .ribbon{height:170px;margin:-20px 0 -10px;overflow:hidden}.ribbon svg{width:300%;margin-left:-100%}.ribbon text{font-size:32px}.ribbon .band{stroke-width:84}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
@@ -223,17 +228,19 @@ nav a:hover{opacity:1}nav a:hover:after{transform:scaleX(1);transform-origin:lef
 <p class="lead" style="margin-top:24px">Книги, развивающие тетради и игры на внимание, память, моторику, речь, воображение, мышление и первые шаги в обучении – через игру и в удовольствие.</p></div>
 <div class="bstage" id="bstage"><i class="bray" style="--a:-60deg;background:var(--orange);transition-delay:0.00s"></i><i class="bray" style="--a:-40deg;background:var(--paper);transition-delay:0.07s"></i><i class="bray" style="--a:-20deg;background:var(--purple);transition-delay:0.14s"></i><i class="bray" style="--a:0deg;background:var(--blue);transition-delay:0.21s"></i><i class="bray" style="--a:20deg;background:var(--coral);transition-delay:0.28s"></i><i class="bray" style="--a:40deg;background:var(--paper);transition-delay:0.35s"></i><i class="bray" style="--a:60deg;background:var(--orange);transition-delay:0.42s"></i><div class="frame tl"><img src="img/books-480.webp" srcset="img/books-480.webp 480w, img/books-960.webp 960w" sizes="(max-width:980px) 90vw, 560px" width="480" height="370" alt="" decoding="async" fetchpriority="high"></div></div>
 </div></section>
+<div class="ribbon" style="margin-top:40px" aria-hidden="true"><svg viewBox="0 0 1440 220" preserveAspectRatio="none"><path id="rbb" class="band" style="stroke:var(--orange)" d="M-60 150 C 260 30, 520 210, 780 115 S 1240 20, 1520 110"/><text dy="10" style="fill:#2a1a12"><textPath id="rbbt" href="#rbb">книги ✦ тетради ✦ игры на липучках ✦ через игру и в удовольствие ✦ книги ✦ тетради ✦ игры на липучках ✦ через игру и в удовольствие ✦ книги ✦ тетради ✦ игры на липучках ✦ через игру и в удовольствие ✦ книги ✦ тетради ✦ игры на липучках ✦ через игру и в удовольствие ✦ книги ✦ тетради ✦ игры на липучках ✦ через игру и в удовольствие ✦ книги ✦ тетради ✦ игры на липучках ✦ через игру и в удовольствие ✦ </textPath></text></svg></div>
 <section style="padding:40px 0 20px"><div class="wrap">
 <h2 class="d h2"><span class="ln in"><span>Издания</span></span></h2>
 <div class="bk-grid">
-  <div class="bk" style="background:var(--paper)"><h3>Издания с таплинка</h3><div class="frame" style="box-shadow:none;padding:0"><img src="img/books-480.webp" srcset="img/books-480.webp 480w, img/books-960.webp 960w" sizes="(max-width:980px) 90vw, 380px" width="480" height="370" alt="" decoding="async" loading="lazy"></div><p style="font-size:15px">Сюда переносим все издания со старой страницы – обложка, название и ссылка на покупку.</p></div>
-  <div class="bk" style="background:var(--orange)"><h3>Новая книга</h3><div class="slot"><div>Обложку и фото разворотов добавим по ссылке с маркетплейса</div></div><a class="btn dark" href="#" style="align-self:flex-start">Купить на маркетплейсе</a></div>
+  <div class="bk" style="background:var(--paper)"><h3>Развивающие книги и тетради</h3><div class="frame" style="box-shadow:none;padding:0"><img src="img/books-480.webp" srcset="img/books-480.webp 480w, img/books-960.webp 960w" sizes="(max-width:980px) 90vw, 380px" width="480" height="370" alt="" decoding="async" loading="lazy"></div><p style="font-size:15px">Книги, тетради и игры на липучках – у каждого издания будет обложка, короткое описание и кнопка покупки.</p></div>
+  <div class="bk" style="background:var(--orange)"><h3>Новая книга</h3><div class="slot"><div>Скоро – новая книга. Обложка и развороты с маркетплейса</div></div><a class="btn dark" href="#" style="align-self:flex-start">Купить на маркетплейсе</a></div>
   <div class="bk" style="background:var(--purple);color:#fff"><h3>Видео о книге</h3><div class="slot"><div><div class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="#5d34a0"><path d="M8 5v14l11-7z"/></svg></div>Видео без надписей издательства – лёгкий плеер, грузится по нажатию</div></div></div>
 </div></div></section>
-<section class="contact" style="padding-top:60px"><div class="sunrays"></div><div class="wrap"><h2 class="d h2"><span class="ln in"><span>Хотите</span></span><span class="ln in"><span class="o">издание?</span></span></h2><p>Напишите – расскажу, где купить.</p><div class="msg"><a href="https://wa.me/79379307655" target="_blank" rel="noopener"><i style="background:#25d366"></i><span>WhatsApp<small>+7 937 930-76-55</small></span></a><a href="https://t.me/yulia_resh" target="_blank" rel="noopener"><i style="background:#2aabee"></i><span>Telegram<small>@yulia_resh</small></span></a></div></div><div class="foot"><div class="wrap row"><span>Юлия Решетова – методолог, автор развивающих книг</span><span>Отдельная страница «Мои издания» – на Тильде так же</span></div><div style="height:60px"></div></div></section>
+<section class="contact" style="padding-top:60px"><div class="sunrays"></div><div class="wrap"><h2 class="d h2"><span class="ln in"><span>Хотите</span></span><span class="ln in"><span class="o">издание?</span></span></h2><p>Напишите – расскажу, где купить.</p><div class="msg"><a href="https://wa.me/79379307655" target="_blank" rel="noopener"><i style="background:#25d366"></i><span>WhatsApp<small>+7 937 930-76-55</small></span></a><a href="https://t.me/yulia_resh" target="_blank" rel="noopener"><i style="background:#2aabee"></i><span>Telegram<small>@yulia_resh</small></span></a></div></div><div class="foot"><div class="wrap row"><span>Юлия Решетова – методолог, автор развивающих книг</span><span>Отдельная страница сайта «Мои издания»</span></div><div style="height:60px"></div></div></section>
 <script>
 (()=>{const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,b=document.getElementById('burst'),ease='cubic-bezier(.65,0,.35,1)';
 setTimeout(()=>document.getElementById('bstage').classList.add('in'),450);
+const rt=document.getElementById('rbbt');let per=0;const t0=performance.now();(function rl(n){if(!per)per=rt.getComputedTextLength()/6;if(per)rt.setAttribute('startOffset',(-(((n-t0)*.04+scrollY*.3)%per)).toFixed(1));if(!rm)requestAnimationFrame(rl)})(t0);
 if(rm)b.style.display='none';else b.animate([{clipPath:'circle(150% at 50% 50%)',transform:'rotate(-60deg)'},{clipPath:'circle(0% at 50% 50%)',transform:'rotate(30deg)'}],{duration:900,delay:100,easing:ease,fill:'forwards'});
 document.querySelectorAll('a[data-page]').forEach(a=>a.addEventListener('click',e=>{if(rm)return;e.preventDefault();b.animate([{clipPath:'circle(0% at 50% 50%)'},{clipPath:'circle(150% at 50% 50%)'}],{duration:650,easing:ease,fill:'forwards'}).onfinish=()=>location.href=a.href}));
 addEventListener('pageshow',e=>{if(e.persisted)b.getAnimations().forEach(a=>a.cancel())});
