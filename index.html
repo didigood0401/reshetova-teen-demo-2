@@ -4,239 +4,206 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Юлия Решетова – педагог-психолог для подростков и родителей</title>
+<title>Юлия Решетова – методолог образовательных программ, автор развивающих книг</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="img/hero-960.webp" imagesrcset="img/hero-480.webp 480w, img/hero-960.webp 940w" imagesizes="(max-width:980px) 50vw, 260px">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Geologica:wght@300;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-960.webp" imagesrcset="img/hero-480.webp 480w, img/hero-960.webp 940w" imagesizes="(max-width:980px) 60vw, 320px">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Geologica:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --green:#245e29; --green-d:#1a4a1f; --green-dd:#12361a; --moss:#8fae5d;
-  --cream:#f1e8d6; --cream-l:#f8f3e9;
-  --terra:#c35230; --orange:#fb9502; --coral:#ff8562;
-  --purple:#5d34a0; --blue:#2655a5; --ink:#1d2a1b;
-  --r:44px; --ease:cubic-bezier(.2,.7,.1,1); --ease-in:cubic-bezier(.65,0,.35,1);
+  --bg:#f6eee2; --bg2:#efe3d1; --paper:#fffaf2; --ink:#2a1a12; --choc:#3a2318;
+  --orange:#fb9502; --terra:#c35230; --coral:#ff8562; --purple:#5d34a0; --blue:#2655a5; --green:#245e29;
+  --r:44px; --ease:cubic-bezier(.2,.7,.1,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Geologica,Arial,sans-serif;font-weight:300;background:var(--green);color:var(--cream-l);font-size:17px;line-height:1.45;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body{font-family:Geologica,Arial,sans-serif;font-weight:300;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 .d{font-family:Unbounded,Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:-.01em;line-height:1.02}
-.o{color:var(--orange)} .t{color:var(--terra)}
+.o{color:var(--orange)}.t{color:var(--terra)}.p{color:var(--purple)}.b{color:var(--blue)}
 .wrap{width:min(1240px,92vw);margin:0 auto;position:relative}
 section{position:relative}
 
-/* ---------- лучевой переход (загрузка и клики по меню) ---------- */
-.burst{position:fixed;inset:-30vmax;z-index:100;pointer-events:none;background:repeating-conic-gradient(from 0deg at 50% 50%,var(--orange) 0 15deg,var(--terra) 15deg 30deg,var(--purple) 30deg 45deg,var(--blue) 45deg 60deg,var(--green-dd) 60deg 75deg,var(--cream) 75deg 90deg);clip-path:circle(0 at 50% 50%)}
+/* лучевой переход */
+.burst{position:fixed;inset:-30vmax;z-index:100;pointer-events:none;background:repeating-conic-gradient(from 0deg at 50% 50%,var(--orange) 0 15deg,var(--terra) 15deg 30deg,var(--purple) 30deg 45deg,var(--blue) 45deg 60deg,var(--coral) 60deg 75deg,var(--paper) 75deg 90deg);clip-path:circle(0 at 50% 50%)}
 .burst.load{clip-path:circle(150% at 50% 50%)}
-.loadname{position:fixed;inset:0;z-index:101;display:grid;place-items:center;pointer-events:none;font-family:Unbounded;font-weight:800;font-size:clamp(26px,5vw,60px);text-transform:uppercase;color:var(--cream-l);text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.loadname{position:fixed;inset:0;z-index:101;display:grid;place-items:center;pointer-events:none;font-family:Unbounded;font-weight:800;font-size:clamp(26px,5vw,60px);text-transform:uppercase;color:var(--paper);text-shadow:0 4px 30px rgba(0,0,0,.35)}
 
-/* ---------- header ---------- */
-header{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(1240px,94vw);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 10px 10px 24px;border-radius:999px;background:rgba(18,54,26,.6);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(241,232,214,.12);transition:transform .5s var(--ease)}
+/* header */
+header{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(1240px,94vw);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 10px 10px 24px;border-radius:999px;background:rgba(255,250,242,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(42,26,18,.08);box-shadow:0 10px 30px -20px rgba(42,26,18,.4);transition:transform .5s var(--ease)}
 header.hide{transform:translate(-50%,-130%)}
 .logo{font-family:Unbounded;font-weight:800;font-size:15px;text-transform:uppercase;line-height:1}
-.logo small{display:block;font-family:Geologica;font-weight:300;font-size:11px;text-transform:none;opacity:.7;margin-top:3px}
+.logo small{display:block;font-family:Geologica;font-weight:300;font-size:11px;text-transform:none;opacity:.65;margin-top:3px}
 nav{display:flex;gap:26px;font-size:14px}
-nav a{position:relative;opacity:.85;transition:opacity .2s}
+nav a{position:relative;opacity:.8;transition:opacity .2s}
 nav a:after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:100%;background:var(--orange);transform:scaleX(0);transform-origin:right;transition:transform .3s var(--ease)}
-nav a:hover{opacity:1} nav a:hover:after{transform:scaleX(1);transform-origin:left}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15px;background:var(--orange);color:var(--green-dd);transition:transform .25s var(--ease),background .25s,box-shadow .25s;white-space:nowrap}
-.btn:hover{background:#ffab33;box-shadow:0 10px 30px -10px rgba(251,149,2,.7)}
-.btn.ghost{background:transparent;color:var(--cream-l);border:1.5px solid rgba(241,232,214,.5)}
-.btn.ghost:hover{background:rgba(241,232,214,.08);box-shadow:none}
+nav a:hover{opacity:1}nav a:hover:after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:15px;background:var(--orange);color:var(--ink);transition:transform .25s var(--ease),background .25s,box-shadow .25s;white-space:nowrap}
+.btn:hover{background:#ffab33;box-shadow:0 12px 30px -12px rgba(251,149,2,.8);transform:translateY(-2px)}
+.btn.dark{background:var(--ink);color:var(--paper)}.btn.dark:hover{background:var(--purple);box-shadow:0 12px 30px -12px rgba(93,52,160,.8)}
+.btn.light{background:var(--paper);color:var(--ink)}.btn.light:hover{background:#fff}
 .btn svg{width:18px;height:18px}
 
-/* ---------- hero: лучи из фото ---------- */
-.hero{min-height:100vh;padding:120px 0 70px;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
-.kicker{display:inline-flex;gap:8px;align-items:center;font-size:14px;padding:8px 16px;border-radius:999px;background:rgba(241,232,214,.1);border:1px solid rgba(241,232,214,.18)}
-.kicker i{width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 12px var(--orange);animation:pulse 1.8s infinite}
-@keyframes pulse{50%{opacity:.35}}
-.hero h1{font-size:clamp(34px,4.6vw,68px);margin:26px 0}
-.lead{font-size:clamp(17px,1.4vw,20px);max-width:520px;opacity:.9}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.stats{display:flex;gap:34px;margin-top:44px;flex-wrap:wrap}
-.stats div{font-size:13px;opacity:.8;max-width:150px}
-.stats b{display:block;font-family:Unbounded;font-size:32px;color:var(--orange);line-height:1;margin-bottom:6px}
-.rays{--h:min(74vh,600px);position:relative;height:var(--h);width:100%}
-.hero .wrap>div:first-child{position:relative;z-index:3}
-.ray{position:absolute;left:50%;bottom:16%;height:calc(var(--h)*.86);width:calc(var(--h)*.86*.2);margin-left:calc(var(--h)*.86*-.1);transform-origin:50% 100%;clip-path:polygon(50% 100%,0 0,100% 0);overflow:hidden;transform:rotate(var(--a)) scaleY(0);transition:transform 1.4s var(--ease)}
-.ray img{position:absolute;left:50%;top:0;width:380%;max-width:none;height:70%;object-fit:cover;transform:translateX(-50%) rotate(calc(var(--a) * -1)) scale(1.1);transform-origin:50% 60%}
-.go .ray{transform:rotate(var(--a)) scaleY(1)}
-.sun{position:absolute;left:50%;bottom:16%;width:120px;height:120px;margin:0 0 -60px -60px;border-radius:50%;background:radial-gradient(circle,#ffd36b 0,rgba(251,149,2,.6) 40%,transparent 70%);filter:blur(4px);opacity:0;transition:opacity 1s .9s}
-.go .sun{opacity:1}
-.portrait{position:absolute;left:50%;bottom:0;width:46%;aspect-ratio:47/56;transform:translateX(-50%) translateY(30px);border-radius:999px 999px 34px 34px;overflow:hidden;border:6px solid var(--cream-l);box-shadow:0 30px 60px -25px rgba(0,0,0,.6);opacity:0;transition:opacity .9s .5s,transform 1.2s .5s var(--ease)}
-.portrait img{width:100%;height:100%;object-fit:cover}
-.go .portrait{opacity:1;transform:translateX(-50%)}
-.sticker{position:absolute;padding:9px 18px;border-radius:999px;font-weight:600;font-size:14px;white-space:nowrap;box-shadow:0 10px 24px -10px rgba(0,0,0,.4);z-index:2}
-.st1{background:var(--purple);color:#fff;left:2%;bottom:30%;transform:rotate(-8deg)}
-.st2{background:var(--orange);color:var(--green-dd);right:0;bottom:12%;transform:rotate(6deg)}
-.firefly{position:absolute;width:10px;height:10px;border-radius:50%;background:#ffd36b;box-shadow:0 0 18px 6px rgba(255,190,60,.55);pointer-events:none;animation:fly 9s ease-in-out infinite}
-@keyframes fly{0%,100%{transform:translate(0,0);opacity:.2}25%{opacity:1}50%{transform:translate(40px,-50px);opacity:.6}75%{transform:translate(-30px,-20px);opacity:1}}
-
-/* ---------- общие появления ---------- */
-.panel{background:var(--cream);color:var(--ink);border-radius:var(--r);margin:0 auto;width:min(1320px,97vw);padding:clamp(60px,8vw,120px) 0;overflow:hidden;will-change:clip-path}
-.h2{font-size:clamp(30px,4.4vw,64px)}
+/* появления */
 .ln{display:block;overflow:hidden;padding-bottom:.06em}
 .ln>span{display:inline-block;transform:translateY(105%);transition:transform 1.1s var(--ease)}
-.in .ln>span{transform:none}
+.in .ln>span,.ln.in>span{transform:none}
 .ln:nth-child(2)>span{transition-delay:.1s}.ln:nth-child(3)>span{transition-delay:.2s}
 .rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
 .rv.in{opacity:1;transform:none}
-/* срез-проявление фото, как осколки на референсе */
-.cut{clip-path:polygon(0 0,0 0,-40% 100%,-40% 100%);transition:clip-path 1.3s var(--ease)}
-.cut.in{clip-path:polygon(0 0,140% 0,100% 100%,-40% 100%)}
-.center{text-align:center}
+.h2{font-size:clamp(28px,4vw,58px)}
 
-/* что развиваем */
-.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:60px}
-.tile{border-radius:28px;padding:22px;min-height:190px;display:flex;align-items:flex-end;font-family:Unbounded;font-weight:700;text-transform:uppercase;font-size:clamp(13px,1.15vw,16px);line-height:1.15;color:#fff;position:relative;overflow:hidden;transition:transform .5s var(--ease)}
-.tile:nth-child(odd){margin-top:30px}
-.tile:hover{transform:translateY(-8px) rotate(-1.5deg)}
-.tile svg{position:absolute;right:-18px;top:-18px;width:110px;height:110px;opacity:.2}
-.a{background:var(--purple)}.b{background:var(--green)}.c{background:var(--blue)}.dd{background:var(--terra)}.e{background:var(--orange);color:var(--green-dd)!important}.f{background:var(--green-d)}
+/* рамка фото – фото целиком, без обрезки */
+.frame{background:var(--paper);padding:10px;border-radius:30px;box-shadow:0 30px 60px -30px rgba(42,26,18,.45)}
+.frame img{border-radius:22px;width:100%}
+.frame.tl{transform:rotate(-4deg)}.frame.tr{transform:rotate(4deg)}
+.reveal{clip-path:inset(0 0 100% 0 round 30px);transition:clip-path 1.2s var(--ease)}
+.reveal.in{clip-path:inset(0 0 0 0 round 30px)}
 
-/* обо мне */
-.about{padding:110px 0}
-.about-card{background:var(--terra);border-radius:var(--r);padding:clamp(40px,6vw,90px);display:grid;grid-template-columns:1fr 1fr;gap:50px;overflow:hidden}
-.about-card p{font-size:18px;margin-bottom:18px}
-.shards{position:relative;min-height:400px}
-.shards figure{position:absolute;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
-.shards figure img{width:100%;height:100%;object-fit:cover}
-.sh1{left:0;top:0;width:58%;height:78%;clip-path:polygon(0 0,100% 0,82% 100%,0 100%);border-radius:28px 0 0 28px}
-.sh2{right:0;top:8%;width:46%;height:46%;clip-path:polygon(22% 0,100% 0,100% 100%,0 100%);border-radius:0 26px 26px 0}
-.sh3{right:6%;bottom:0;width:50%;height:40%;clip-path:polygon(0 0,100% 0,100% 100%,18% 100%);border-radius:0 26px 26px 0}
+/* HERO */
+.hero{min-height:100vh;padding:120px 0 60px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.hero .txt{position:relative;z-index:3}
+.kicker{display:inline-flex;gap:8px;align-items:center;font-size:14px;padding:8px 16px;border-radius:999px;background:var(--paper);border:1px solid rgba(42,26,18,.08)}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 12px var(--orange);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.hero h1{font-size:clamp(40px,6vw,92px);margin:24px 0 22px}
+.lead{font-size:clamp(18px,1.5vw,22px);max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.stage{position:relative;height:min(78vh,640px)}
+.sray{position:absolute;left:50%;bottom:12%;width:20%;height:88%;margin-left:-10%;transform-origin:50% 100%;clip-path:polygon(50% 100%,0 0,100% 0);transform:rotate(var(--a)) scaleY(0);transition:transform 1.3s var(--ease)}
+.go .sray{transform:rotate(var(--a)) scaleY(1)}
+.stage .portrait{position:absolute;left:50%;bottom:0;width:44%;transform:translateX(-50%) translateY(40px);opacity:0;transition:opacity .9s .5s,transform 1.2s .5s var(--ease);z-index:2}
+.stage .portrait .frame{border-radius:999px 999px 34px 34px;padding:10px}
+.stage .portrait img{border-radius:999px 999px 26px 26px}
+.go .portrait{opacity:1;transform:translateX(-50%)}
+.stage .card1,.stage .card2{position:absolute;width:34%;z-index:3;opacity:0;transition:opacity .8s,transform 1.2s var(--ease)}
+.stage .card1{left:0;top:16%;transform:rotate(-14deg) translateY(30px);transition-delay:.9s}
+.stage .card2{right:0;top:8%;transform:rotate(12deg) translateY(30px);transition-delay:1.05s}
+.go .card1{opacity:1;transform:rotate(-7deg)}
+.go .card2{opacity:1;transform:rotate(6deg)}
+.sticker{position:absolute;padding:9px 18px;border-radius:999px;font-weight:600;font-size:14px;white-space:nowrap;box-shadow:0 10px 24px -10px rgba(0,0,0,.4);z-index:4}
 
-/* ценности */
-.values{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:56px;perspective:900px}
-.val{border-radius:30px;padding:30px 26px 28px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;transition:transform .2s ease-out}
-.val .n{font-family:Unbounded;font-size:13px;opacity:.75}
-.val h3{font-family:Unbounded;text-transform:uppercase;font-size:clamp(16px,1.5vw,21px);line-height:1.15}
+/* интро – текст проявляется по словам */
+.intro{padding:70px 0 110px}
+.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.say{font-family:Unbounded;font-weight:700;font-size:clamp(22px,2.6vw,38px);line-height:1.22;text-transform:none;letter-spacing:-.01em}
+.say .w{opacity:.14;transition:opacity .4s}
+.say .w.on{opacity:1}
+.say .hl{color:var(--terra)}.say .hl2{color:var(--purple)}.say .hl3{color:var(--blue)}
 
-/* лента по волне */
-.ribbon{height:240px;margin:-60px 0 -40px;z-index:3;pointer-events:none}
-.ribbon svg{width:100%;height:100%;overflow:visible}
-.ribbon .band{fill:none;stroke:var(--terra);stroke-width:74}
-.ribbon text{font-family:Unbounded;font-weight:700;font-size:30px;fill:var(--cream-l);text-transform:uppercase}
+/* блок-панели */
+.panel{border-radius:var(--r);margin:0 auto;width:min(1320px,97vw);padding:clamp(56px,7vw,110px) 0;overflow:hidden;will-change:clip-path}
+.choc{background:var(--choc);color:var(--paper)}
+.orng{background:var(--terra);color:var(--paper)}
+.paper{background:var(--paper)}
+.note{display:inline-block;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,250,242,.14);margin-bottom:20px}
 
-/* кольцо из фото-осколков */
-.ring-sec{padding:100px 0 60px;overflow:hidden}
-.ring-grid{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:56px}
-.ring-wrap{position:relative;aspect-ratio:4/5;width:100%;max-width:560px;justify-self:end}
-.ring-wrap svg{width:100%;height:100%;overflow:visible}
-.ring-wrap .sec{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.6);transition:opacity .9s var(--ease),transform 1.1s var(--ease)}
-.ring-wrap.in .sec{opacity:1;transform:none}
-.ring-txt .chip{display:inline-block;padding:9px 18px;border-radius:999px;background:var(--purple);color:#fff;font-weight:600;font-size:15px;margin-top:26px}
-.ring-txt p{font-size:18px;opacity:.9;margin-top:22px;max-width:420px}
+/* методолог */
+.method-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:start}
+.method .h2,.books .h2,.zan-head .h2{font-size:clamp(24px,2.9vw,42px)}
+.method p{font-size:19px;opacity:.92;margin-top:26px;max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;align-content:flex-start}
+.chip{padding:13px 20px;border-radius:999px;font-weight:600;font-size:15px;opacity:0;transform:translateY(24px) rotate(var(--r,0deg));transition:opacity .7s var(--ease),transform .9s var(--ease)}
+.chips.in .chip{opacity:1;transform:rotate(var(--r,0deg))}
+.chip:hover{transform:translateY(-4px) rotate(0)!important}
+.path{position:relative;margin-top:40px;height:120px}
+.path svg{width:100%;height:100%;overflow:visible}
+.path .ln2{fill:none;stroke:var(--orange);stroke-width:4;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;transition:stroke-dashoffset 2.4s var(--ease)}
+.path.in .ln2{stroke-dashoffset:0}
+.path text{font-size:14px;fill:var(--paper);font-family:Geologica}
 
-/* направления – стопка карточек */
-.dirs{padding:60px 0 40px}
-.card{position:sticky;top:110px;margin-bottom:40px;border-radius:var(--r);padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:1.05fr .95fr;gap:40px;min-height:520px;transform-origin:50% 0;box-shadow:0 -20px 50px -30px rgba(0,0,0,.45)}
-.card:nth-child(1){background:var(--cream);color:var(--ink)}
-.card:nth-child(2){background:var(--blue)}
-.card:nth-child(3){background:var(--orange);color:var(--green-dd)}
-.card:nth-child(4){background:var(--terra)}
-.card:nth-child(5){background:var(--purple)}
-.card .num{font-family:Unbounded;font-size:14px;opacity:.7}
-.card h3{font-family:Unbounded;text-transform:uppercase;font-size:clamp(26px,3.2vw,46px);line-height:1.02;margin:18px 0 22px}
-.card p{font-size:17px;max-width:470px}
-.more{margin-top:26px;display:inline-flex;font-weight:600;font-size:15px;border-bottom:1.5px solid currentColor;padding-bottom:3px}
-/* веер-фото в карточке */
-.fan{position:relative;min-height:380px}
-.fan figure{position:absolute;left:50%;bottom:0;width:30%;height:100%;margin-left:-15%;transform-origin:50% 100%;clip-path:polygon(50% 100%,0 0,100% 0);overflow:hidden;transform:rotate(calc(var(--a)*.3));transition:transform 1.1s var(--ease)}
-.fan figure img{position:absolute;left:50%;top:0;width:300%;max-width:none;height:80%;object-fit:cover;transform:translateX(-50%) rotate(calc(var(--a) * -1))}
-.card.in .fan figure{transform:rotate(var(--a))}
-
-/* онлайн */
-.online{padding:120px 0}
-.online-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
-.new{display:inline-block;background:var(--orange);color:var(--green-dd);font-weight:600;font-size:12px;padding:6px 12px;border-radius:999px;transform:rotate(-4deg);margin-bottom:20px}
-.steps{display:grid;gap:14px}
-.step{display:grid;grid-template-columns:70px 1fr;gap:20px;padding:26px 28px;border-radius:28px;background:rgba(241,232,214,.07);border:1px solid rgba(241,232,214,.14);transition:background .3s,transform .4s var(--ease)}
-.step:hover{background:rgba(241,232,214,.13);transform:translateX(8px)}
-.step b{font-family:Unbounded;font-size:34px;color:var(--orange);line-height:1}
-.step h4{font-family:Unbounded;text-transform:uppercase;font-size:17px;margin-bottom:8px}
-.step p{font-size:16px;opacity:.85}
-.globe{margin-top:40px;max-width:320px}
-
-/* издания: веер лучей из книги */
+/* автор книг */
 .books{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.book-stage{position:relative;aspect-ratio:1/1}
-.book-stage .bray{position:absolute;left:50%;bottom:40%;width:14%;height:58%;margin-left:-7%;transform-origin:50% 100%;clip-path:polygon(50% 100%,0 0,100% 0);transform:rotate(var(--a)) scaleY(0);transition:transform 1.2s var(--ease)}
-.book-stage.in .bray{transform:rotate(var(--a)) scaleY(1)}
-.book-stage figure{position:absolute;left:8%;right:8%;bottom:0;border-radius:32px;overflow:hidden;box-shadow:0 40px 70px -35px rgba(0,0,0,.5);transform:rotate(-3deg)}
-.book-stage .sticker{background:var(--purple);color:#fff;right:0;bottom:52%;transform:rotate(7deg)}
-.books p{font-size:20px;margin:26px 0 30px;max-width:480px}
+.books p{font-size:19px;margin:26px 0 32px;max-width:520px}
+.bstage{position:relative;padding-top:18%}
+.bray{position:absolute;left:50%;top:0;width:12%;height:70%;margin-left:-6%;transform-origin:50% 100%;clip-path:polygon(50% 100%,0 0,100% 0);transform:rotate(var(--a)) scaleY(0);transition:transform 1.2s var(--ease)}
+.bstage.in .bray{transform:rotate(var(--a)) scaleY(1)}
+.bstage .frame{position:relative;z-index:2}
+
+/* занятия */
+.zan{padding:120px 0 40px}
+.zan-head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;margin-bottom:70px}
+.zan-head p{font-size:18px;margin-bottom:14px}
+.ring{position:relative;width:min(420px,80vw);aspect-ratio:1;margin:10px auto 0}
+.ring svg{width:100%;height:100%;overflow:visible}
+.ring .sg{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.7);transition:opacity .8s,transform 1s var(--ease)}
+.ring.in .sg{opacity:1;transform:none}
+.ring text{font-family:Unbounded;font-weight:700;font-size:13px;fill:#fff;text-transform:uppercase}
+.card{position:sticky;top:110px;margin-bottom:40px;border-radius:var(--r);padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;transform-origin:50% 0;box-shadow:0 -20px 50px -30px rgba(42,26,18,.4)}
+.card:nth-child(1){background:var(--paper)}
+.card:nth-child(2){background:var(--blue);color:#fff}
+.card:nth-child(3){background:var(--orange)}
+.card:nth-child(4){background:var(--terra);color:#fff}
+.card:nth-child(5){background:var(--purple);color:#fff}
+.card .num{font-family:Unbounded;font-size:14px;opacity:.7}
+.card h3{font-family:Unbounded;text-transform:uppercase;font-size:clamp(24px,3vw,44px);line-height:1.02;margin:18px 0 22px}
+.card p{font-size:17px;max-width:480px}
+.more{margin-top:26px;display:inline-flex;font-weight:600;font-size:15px;border-bottom:1.5px solid currentColor;padding-bottom:3px}
+.cm{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cm .frame{padding:7px;border-radius:24px}.cm .frame img{border-radius:18px}
+.cm .wide{grid-column:span 2}
+.cm .frame:nth-child(2){transform:rotate(-2deg)}.cm .frame:nth-child(3){transform:rotate(2deg)}
 
 /* образование */
 .edu{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
 .ed{border-radius:30px;padding:28px 24px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .5s var(--ease)}
-.ed:hover{transform:translateY(-10px)}
+.ed:hover{transform:translateY(-10px) rotate(-1deg)}
 .ed .y{font-family:Unbounded;font-size:46px;font-weight:700;line-height:1}
 .ed p{font-size:15px;line-height:1.4}
 
 /* галерея */
-.gal{padding:110px 0 40px;overflow:hidden}
-.track{display:flex;gap:18px;width:max-content;animation:mq 60s linear infinite}
+.gal{padding:100px 0 30px;overflow:hidden}
+.track{display:flex;gap:26px;width:max-content;animation:mq 70s linear infinite;align-items:center;padding:20px 0}
 .gal:hover .track{animation-play-state:paused}
-.track figure{height:280px;width:330px;overflow:hidden;flex:none}
-.track figure:nth-child(odd){clip-path:polygon(8% 0,100% 0,92% 100%,0 100%)}
-.track figure:nth-child(even){clip-path:polygon(0 0,92% 0,100% 100%,8% 100%);margin-top:20px}
-.track img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
-.track figure:hover img{transform:scale(1.08)}
+.track .frame{flex:none;width:300px;padding:8px;border-radius:26px}
+.track .frame img{border-radius:19px}
+.track .frame:nth-child(odd){transform:rotate(-3deg)}.track .frame:nth-child(even){transform:rotate(3deg) translateY(14px)}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* контакты */
-.contact{padding:120px 0 0;text-align:center;overflow:hidden}
-.contact .sunrays{position:absolute;left:50%;top:180px;width:1400px;height:1400px;margin-left:-700px;background:repeating-conic-gradient(rgba(241,232,214,.06) 0 6deg,transparent 6deg 14deg);border-radius:50%;animation:spin 80s linear infinite;pointer-events:none;mask:radial-gradient(circle,#000 20%,transparent 62%);-webkit-mask:radial-gradient(circle,#000 20%,transparent 62%)}
+.contact{padding:110px 0 0;text-align:center;overflow:hidden}
+.sunrays{position:absolute;left:50%;top:150px;width:1400px;height:1400px;margin-left:-700px;background:repeating-conic-gradient(rgba(251,149,2,.12) 0 6deg,transparent 6deg 14deg);border-radius:50%;animation:spin 80s linear infinite;pointer-events:none;mask:radial-gradient(circle,#000 20%,transparent 62%);-webkit-mask:radial-gradient(circle,#000 20%,transparent 62%)}
 @keyframes spin{to{transform:rotate(360deg)}}
-.contact p{font-size:19px;opacity:.85;margin:24px auto 38px;max-width:560px}
+.contact p{font-size:19px;margin:24px auto 38px;max-width:560px}
 .msg{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
-.msg a{display:flex;align-items:center;gap:14px;padding:18px 28px 18px 18px;border-radius:26px;background:var(--cream-l);color:var(--ink);font-weight:600;text-align:left;transition:transform .3s var(--ease)}
+.msg a{display:flex;align-items:center;gap:14px;padding:18px 30px 18px 18px;border-radius:26px;background:var(--paper);font-weight:600;text-align:left;box-shadow:0 20px 40px -25px rgba(42,26,18,.5);transition:transform .3s var(--ease)}
 .msg a small{display:block;font-weight:300;font-size:13px;opacity:.7}
 .msg a i{width:46px;height:46px;border-radius:14px;display:grid;place-items:center}
 .msg a:hover{transform:translateY(-6px) rotate(-1deg)}
-.foot{margin-top:110px;background:var(--green-d);border-radius:var(--r) var(--r) 0 0;padding:44px 0 0;overflow:hidden;position:relative}
+.foot{margin-top:110px;background:var(--choc);color:var(--paper);border-radius:var(--r) var(--r) 0 0;padding:44px 0 0;overflow:hidden}
 .foot .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;opacity:.75;text-align:left}
-.word{font-family:Unbounded;font-weight:800;text-transform:uppercase;font-size:clamp(46px,13.4vw,200px);line-height:.8;color:var(--moss);letter-spacing:-.04em;margin-top:40px;white-space:nowrap;transform:translateY(12%)}
+.word{font-family:Unbounded;font-weight:800;text-transform:uppercase;font-size:clamp(46px,13.4vw,200px);line-height:.8;color:var(--orange);letter-spacing:-.04em;margin-top:40px;white-space:nowrap;transform:translateY(12%)}
 .word span{display:inline-block;transform:translateY(100%);transition:transform 1s var(--ease)}
 .word.in span{transform:none}
-.demo-note{position:fixed;left:14px;bottom:14px;z-index:60;font-size:12px;background:rgba(18,54,26,.8);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;border:1px solid rgba(241,232,214,.15)}
+.demo-note{position:fixed;left:14px;bottom:14px;z-index:60;font-size:12px;background:rgba(255,250,242,.85);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;border:1px solid rgba(42,26,18,.1)}
 .lazy-sec{content-visibility:auto;contain-intrinsic-size:auto 900px}
 
 @media (max-width:980px){
   nav{display:none}
-  .hero .wrap,.about-card,.online-grid,.books,.ring-grid{grid-template-columns:1fr}
-  .rays{--h:500px;max-width:520px;margin:20px auto 0}
-  .tiles{grid-template-columns:repeat(2,1fr)}
-  .tile:nth-child(odd){margin-top:0}
-  .values,.edu{grid-template-columns:1fr 1fr}
-  .card{grid-template-columns:1fr;min-height:0;top:84px}
-  .fan{min-height:260px}
-  .ring-wrap{justify-self:center;max-width:520px}
+  .hero .wrap,.intro-grid,.method-grid,.books,.zan-head{grid-template-columns:1fr}
+  .stage{height:520px;max-width:520px;margin:10px auto 0;width:100%}
+  .card{grid-template-columns:1fr;top:84px}
+  .edu{grid-template-columns:1fr 1fr}
 }
 @media (max-width:560px){
   body{font-size:16px}
-  .rays{--h:430px}
-  .ring-wrap{max-width:100%}
-  header{padding:8px 8px 8px 18px}
-  header .btn{padding:12px 18px;font-size:14px}
-  .values,.edu{grid-template-columns:1fr}
-  .val,.ed{min-height:170px}
-  .shards{min-height:320px}
-  .track figure{height:200px;width:240px}
-  .ribbon{height:160px}.ribbon text{font-size:40px}
+  header{padding:8px 8px 8px 18px}header .btn{padding:12px 18px;font-size:14px}
+  .stage{height:430px}
+  .edu{grid-template-columns:1fr}.ed{min-height:170px}
+  .track .frame{width:220px}
   .card h3{font-size:clamp(19px,5.6vw,28px)}
   .contact .h2{font-size:clamp(22px,6.9vw,36px)}
+  .hero h1{font-size:clamp(34px,10.5vw,48px)}
   .demo-note{display:none}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
-  .rv,.ln>span,.word span{opacity:1;transform:none}
-  .cut{clip-path:none}
+  .rv,.ln>span,.word span,.chip{opacity:1;transform:none}
+  .reveal{clip-path:none}.say .w{opacity:1}
   .burst,.loadname{display:none}
-  .ray,.bray{transform:rotate(var(--a))}
-  .portrait{opacity:1;transform:translateX(-50%)}
+  .sray,.bray{transform:rotate(var(--a))}
+  .stage .portrait{opacity:1;transform:translateX(-50%)}.stage .card1,.stage .card2{opacity:1}
 }
 </style>
 </head>
@@ -245,294 +212,219 @@ nav a:hover{opacity:1} nav a:hover:after{transform:scaleX(1);transform-origin:le
 <div class="loadname" id="loadname">Юлия Решетова</div>
 
 <header id="hdr">
-  <a href="#top" class="logo">Юлия Решетова<small>педагог-психолог</small></a>
-  <nav><a href="#about">Обо мне</a><a href="#dirs">Направления</a><a href="#online">Онлайн</a><a href="#books">Издания</a><a href="#edu">Образование</a></nav>
-  <a class="btn" href="https://t.me/yulia_resh" target="_blank" rel="noopener">Записаться</a>
+  <a href="#top" class="logo">Юлия Решетова<small>методолог · автор книг</small></a>
+  <nav><a href="#method">Методолог</a><a href="#author">Автор книг</a><a href="#zan">Занятия</a><a href="#edu">Образование</a><a href="#contact">Контакты</a></nav>
+  <a class="btn" href="https://t.me/yulia_resh" target="_blank" rel="noopener">Написать</a>
 </header>
 
-<!-- HERO: портрет и лучи из фото (референс «Look up, kid») -->
+<!-- 1. HERO -->
 <section class="hero" id="top">
-  <span class="firefly" style="left:12%;top:30%"></span><span class="firefly" style="left:46%;top:16%;animation-delay:-3s"></span><span class="firefly" style="left:90%;top:64%;animation-delay:-5s"></span>
   <div class="wrap">
-    <div>
-      <span class="kicker rv"><i></i>Онлайн-занятия из любой страны</span>
-      <h1 class="d rvh"><span class="ln"><span>Педагог-психолог</span></span><span class="ln"><span>для <span class="o">подростков</span></span></span><span class="ln"><span>и родителей</span></span></h1>
-      <p class="lead rv">Детский педагог-психолог, специалист по раннему развитию, автор-составитель развивающих тетрадей, игр и книг.</p>
+    <div class="txt">
+      <span class="kicker rv"><i></i>Онлайн и офлайн</span>
+      <h1 class="d rvh"><span class="ln"><span>Юлия</span></span><span class="ln"><span class="o">Решетова</span></span></h1>
+      <p class="lead rv">Методолог образовательных программ и курсов, автор развивающих книг, игр и тетрадей.</p>
       <div class="cta rv">
-        <a class="btn" href="https://t.me/yulia_resh" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg>Написать в Telegram</a>
-        <a class="btn ghost" href="#dirs">Направления занятий</a>
-      </div>
-      <div class="stats rv">
-        <div><b data-count="2019">2019</b>психолого-педагогическое образование</div>
-        <div><b data-count="5">5</b>направлений занятий</div>
-        <div><b>1:1</b>индивидуально и в группе</div>
+        <a class="btn" href="#zan">Занятия</a>
+        <a class="btn dark" href="books.html" data-page>Издания</a>
       </div>
     </div>
-    <div class="rays" id="rays">
-      <div class="ray" style="--a:-45deg;transition-delay:.45s"><img src="img/p02-480.webp" srcset="img/p02-480.webp 480w, img/p02-960.webp 706w" sizes="25vw" width="480" height="405" alt="" decoding="async" loading="lazy"></div>
-      <div class="ray" style="--a:-30deg;transition-delay:.3s"><img src="img/d3-480.webp" srcset="img/d3-480.webp 480w, img/d3-960.webp 920w" sizes="25vw" width="480" height="290" alt="" decoding="async" loading="lazy"></div>
-      <div class="ray" style="--a:-15deg;transition-delay:.15s"><img src="img/p05-480.webp" srcset="img/p05-480.webp 480w, img/p05-960.webp 704w" sizes="25vw" width="480" height="406" alt="" decoding="async" loading="lazy"></div>
-      <div class="ray" style="--a:0deg"><img src="img/d4-480.webp" srcset="img/d4-480.webp 480w, img/d4-960.webp 920w" sizes="25vw" width="480" height="292" alt="" decoding="async" loading="lazy"></div>
-      <div class="ray" style="--a:15deg;transition-delay:.15s"><img src="img/p08-480.webp" srcset="img/p08-480.webp 480w, img/p08-960.webp 706w" sizes="25vw" width="480" height="405" alt="" decoding="async" loading="lazy"></div>
-      <div class="ray" style="--a:30deg;transition-delay:.3s"><img src="img/p10-480.webp" srcset="img/p10-480.webp 480w, img/p10-960.webp 706w" sizes="25vw" width="480" height="405" alt="" decoding="async" loading="lazy"></div>
-      <div class="ray" style="--a:45deg;transition-delay:.45s"><img src="img/p03-480.webp" srcset="img/p03-480.webp 480w, img/p03-960.webp 704w" sizes="25vw" width="480" height="406" alt="" decoding="async" loading="lazy"></div>
-      <div class="sun"></div>
-      <div class="portrait"><img src="img/hero-480.webp" srcset="img/hero-480.webp 480w, img/hero-960.webp 940w" sizes="(max-width:980px) 50vw, 260px" width="480" height="571" alt="Юлия Решетова" decoding="async" fetchpriority="high"></div>
-      <span class="sticker st1">Я рядом</span>
-      <span class="sticker st2">Давай дружить!</span>
+    <div class="stage" id="stage">
+      <i class="sray" style="--a:-46deg;background:var(--blue);transition-delay:0.32s"></i><i class="sray" style="--a:-34.5deg;background:var(--purple);transition-delay:0.24s"></i><i class="sray" style="--a:-23deg;background:var(--terra);transition-delay:0.16s"></i><i class="sray" style="--a:-11.5deg;background:var(--orange);transition-delay:0.08s"></i><i class="sray" style="--a:0deg;background:var(--coral);transition-delay:0.00s"></i><i class="sray" style="--a:11.5deg;background:var(--orange);transition-delay:0.08s"></i><i class="sray" style="--a:23deg;background:var(--blue);transition-delay:0.16s"></i><i class="sray" style="--a:34.5deg;background:var(--purple);transition-delay:0.24s"></i><i class="sray" style="--a:46deg;background:var(--terra);transition-delay:0.32s"></i>
+      <div class="card1"><div class="frame"><img src="img/p05-480.webp" srcset="img/p05-480.webp 480w, img/p05-960.webp 704w" sizes="25vw" width="480" height="406" alt="" decoding="async" loading="lazy"></div></div>
+      <div class="card2"><div class="frame"><img src="img/books-480.webp" srcset="img/books-480.webp 480w, img/books-960.webp 960w" sizes="25vw" width="480" height="370" alt="" decoding="async" loading="lazy"></div></div>
+      <div class="portrait"><div class="frame"><img src="img/hero-480.webp" srcset="img/hero-480.webp 480w, img/hero-960.webp 940w" sizes="(max-width:980px) 45vw, 300px" width="480" height="571" alt="Юлия Решетова" decoding="async" fetchpriority="high"></div></div>
+      <span class="sticker" style="background:var(--purple);color:#fff;left:4%;bottom:18%;transform:rotate(-8deg)">через игру</span>
+      <span class="sticker" style="background:var(--blue);color:#fff;right:2%;bottom:30%;transform:rotate(7deg)">с удовольствием</span>
     </div>
   </div>
 </section>
 
-<!-- ЧТО РАЗВИВАЕМ -->
-<section class="panel clipin" id="about">
-  <div class="wrap center">
-    <h2 class="d h2 rvh"><span class="ln"><span>На занятиях мы познаём мир</span></span><span class="ln"><span>через <span class="t">игру</span> и развиваем</span></span></h2>
-    <div class="tiles">
-      <div class="tile a rv"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#fff"/></svg>Речь</div>
-      <div class="tile b rv"><svg viewBox="0 0 100 100"><rect width="100" height="100" rx="30" fill="#fff"/></svg>Внимание</div>
-      <div class="tile c rv"><svg viewBox="0 0 100 100"><path d="M50 0l14 36 36 14-36 14-14 36-14-36L0 50l36-14z" fill="#fff"/></svg>Мышление</div>
-      <div class="tile dd rv"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#fff"/></svg>Моторику</div>
-      <div class="tile e rv"><svg viewBox="0 0 100 100"><path d="M50 90 10 50a22 22 0 0 1 40-26 22 22 0 0 1 40 26z" fill="#fff"/></svg>Эмоцио&shy;нальный интеллект</div>
-      <div class="tile f rv"><svg viewBox="0 0 100 100"><path d="M50 0l14 36 36 14-36 14-14 36-14-36L0 50l36-14z" fill="#fff"/></svg>Творческий потенциал</div>
+<!-- 2. ИНТРО -->
+<section class="intro">
+  <div class="wrap intro-grid">
+    <p class="say" id="say">Создаю полезный контент на стыке <span class="hl">педагогики</span>, <span class="hl2">психологии</span>, <span class="hl3">нейропсихологии</span> и <span class="hl">живой практики</span> – чтобы обучение опиралось на реальные возможности возраста и давало понятный результат.</p>
+    <div class="frame tr reveal"><img src="img/d1-480.webp" srcset="img/d1-480.webp 480w, img/d1-960.webp 920w" sizes="40vw" width="480" height="292" alt="" decoding="async" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- 3. МЕТОДОЛОГ -->
+<section class="panel choc clipin" id="method">
+  <div class="wrap method-grid">
+    <div class="method">
+      <h2 class="d h2 rvh"><span class="ln"><span>Методолог</span></span><span class="ln"><span class="o">образовательных</span></span><span class="ln"><span>проектов и курсов</span></span></h2>
+      <p class="rv">Проектирую и веду онлайн- и офлайн-курсы и программы для подростков от первой задумки до полного завершения: архитектура, формат и содержание, логика пути ученика, сценарии, интерактивы, тренажёры, задания и практики, механики вовлечения, гайды и опоры для команды и доработка на каждом этапе до конца курса.</p>
+    </div>
+    <div>
+      <div class="chips" id="chips">
+        <span class="chip" style="background:var(--orange);color:var(--ink);--r:-3deg">архитектура</span>
+        <span class="chip" style="background:var(--paper);color:var(--ink);--r:2deg">формат и содержание</span>
+        <span class="chip" style="background:var(--purple);color:#fff;--r:-2deg">логика пути ученика</span>
+        <span class="chip" style="background:var(--blue);color:#fff;--r:3deg">сценарии</span>
+        <span class="chip" style="background:var(--coral);color:var(--ink);--r:-4deg">интерактивы</span>
+        <span class="chip" style="background:var(--terra);color:#fff;--r:2deg">тренажёры</span>
+        <span class="chip" style="background:var(--paper);color:var(--ink);--r:-1deg">задания и практики</span>
+        <span class="chip" style="background:var(--orange);color:var(--ink);--r:3deg">механики вовлечения</span>
+        <span class="chip" style="background:var(--purple);color:#fff;--r:-3deg">гайды и опоры для команды</span>
+        <span class="chip" style="background:var(--blue);color:#fff;--r:1deg">доработка на каждом этапе</span>
+      </div>
+      <div class="path" id="path">
+        <svg viewBox="0 0 600 120" preserveAspectRatio="none"><path class="ln2" d="M10 90 C 120 10, 200 110, 300 60 S 480 10, 590 50"/>
+          <circle cx="10" cy="90" r="8" fill="#fb9502"/><circle cx="590" cy="50" r="8" fill="#fb9502"/>
+          <text x="0" y="118">первая задумка</text><text x="600" y="20" text-anchor="end">полное завершение</text></svg>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ОБО МНЕ: фото-осколки -->
-<section class="about">
-  <div class="wrap">
-    <div class="about-card rv">
+<!-- 4. АВТОР КНИГ -->
+<section style="padding:110px 0" id="author">
+  <div class="panel orng clipin">
+    <div class="wrap books">
       <div>
-        <h2 class="d h2 rvh" style="font-size:clamp(26px,3vw,44px)"><span class="ln"><span>Пространство,</span></span><span class="ln"><span>где <span class="o">комфортно</span></span></span><span class="ln"><span>и интересно</span></span></h2>
-        <div style="margin-top:30px">
-          <p>Работаю с детьми и сопровождаю их родителей в период взросления.</p>
-          <p>Я создаю пространство, где ребёнку комфортно и интересно: он с удовольствием проявляет себя, задаёт вопросы, пробует новое, учится дружить и понимать других, справляться с эмоциями и радоваться открытиям.</p>
-        </div>
+        <h2 class="d h2 rvh"><span class="ln"><span>Автор книг</span></span><span class="ln"><span>и развивающих</span></span><span class="ln"><span style="color:var(--ink)">материалов</span></span></h2>
+        <p class="rv">Создаю книги, развивающие тетради и игры, с которыми хочется заниматься – и ребёнку, и взрослому рядом. Разрабатываю отдельные книги и целые линейки пособий на внимание, память, моторику, речь, воображение, мышление и первые шаги в обучении. Всё выстроено через игру и в удовольствие – без скуки, зубрёжки и давления, с опорой на живой интерес и возрастные возможности ребёнка.</p>
+        <a class="btn light rv" href="books.html" data-page>Мои издания →</a>
       </div>
-      <div class="shards">
-        <figure class="sh1 cut"><img src="img/p05-480.webp" srcset="img/p05-480.webp 480w, img/p05-960.webp 704w" sizes="30vw" width="480" height="406" alt="" decoding="async" loading="lazy"></figure>
-        <figure class="sh2 cut" style="transition-delay:.15s"><img src="img/p09-480.webp" srcset="img/p09-480.webp 480w, img/p09-960.webp 704w" sizes="25vw" width="480" height="406" alt="" decoding="async" loading="lazy"></figure>
-        <figure class="sh3 cut" style="transition-delay:.3s"><img src="img/p11-480.webp" srcset="img/p11-480.webp 480w, img/p11-960.webp 704w" sizes="25vw" width="480" height="406" alt="" decoding="async" loading="lazy"></figure>
-        <span class="sticker" style="background:var(--orange);color:var(--green-dd);left:40%;top:50%;transform:rotate(-6deg)">я слышу тебя</span>
+      <div class="bstage" id="bstage">
+        <i class="bray" style="--a:-60deg;background:var(--orange);transition-delay:0.00s"></i><i class="bray" style="--a:-40deg;background:var(--paper);transition-delay:0.07s"></i><i class="bray" style="--a:-20deg;background:var(--purple);transition-delay:0.14s"></i><i class="bray" style="--a:0deg;background:var(--blue);transition-delay:0.21s"></i><i class="bray" style="--a:20deg;background:var(--coral);transition-delay:0.28s"></i><i class="bray" style="--a:40deg;background:var(--paper);transition-delay:0.35s"></i><i class="bray" style="--a:60deg;background:var(--orange);transition-delay:0.42s"></i>
+        <div class="frame tl"><img src="img/books-480.webp" srcset="img/books-480.webp 480w, img/books-960.webp 960w" sizes="45vw" width="480" height="370" alt="" decoding="async" loading="lazy"></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ЦЕННОСТИ -->
-<section style="padding:30px 0 120px">
+<!-- 5. ЗАНЯТИЯ -->
+<section class="zan" id="zan">
   <div class="wrap">
-    <h2 class="d h2 rvh"><span class="ln"><span>Мои <span class="o">ценности</span></span></span></h2>
-    <div class="values">
-      <div class="val rv tilt" style="background:var(--orange);color:var(--green-dd)"><span class="n">01</span><h3>Искренность и открытость</h3></div>
-      <div class="val rv tilt" style="background:var(--blue)"><span class="n">02</span><h3>Уважение к личности ребёнка</h3></div>
-      <div class="val rv tilt" style="background:var(--terra)"><span class="n">03</span><h3>Экологичный подход без гаджетов и мультфильмов</h3></div>
-      <div class="val rv tilt" style="background:var(--purple)"><span class="n">04</span><h3>Развитие через игру и радость открытия</h3></div>
+    <div class="zan-head">
+      <div>
+        <h2 class="d h2 rvh"><span class="ln"><span>Развивающие занятия,</span></span><span class="ln"><span class="t">эмоциональный интеллект</span></span><span class="ln"><span>и мастер-классы</span></span></h2>
+        <div class="ring" id="ring"><svg viewBox="0 0 400 400" aria-hidden="true"><g id="ringg"></g><circle cx="200" cy="200" r="92" fill="#fffaf2"/><text x="200" y="196" text-anchor="middle" style="font-size:60px;fill:#2a1a12">5</text><text x="200" y="226" text-anchor="middle" style="font-size:14px;fill:#c35230">направлений</text></svg></div>
+      </div>
+      <div class="rv" style="padding-top:8px">
+        <p>Работаю с детьми дошкольного возраста и сопровождаю их родителей в период раннего развития.</p>
+        <p>На занятиях мы познаём мир через игру, развиваем речь и внимание, мышление и моторику, эмоциональный интеллект, раскрываем творческий потенциал.</p>
+        <p>Я создаю пространство, где ребёнку комфортно и интересно: он с удовольствием проявляет себя, задаёт вопросы, пробует новое, учится дружить и понимать других, справляться с эмоциями и радоваться открытиям.</p>
+      </div>
     </div>
-  </div>
-</section>
-
-<div class="ribbon" aria-hidden="true">
-  <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
-    <path id="rb" class="band" d="M-40 170 C 260 40, 520 230, 780 130 S 1240 20, 1500 120"/>
-    <text dy="11"><textPath id="rbt" href="#rb" startOffset="0">искренность ✦ уважение к личности ✦ развитие через игру ✦ радость открытия ✦ искренность ✦ уважение к личности ✦ развитие через игру ✦ радость открытия ✦</textPath></text>
-  </svg>
-</div>
-
-<!-- КОЛЬЦО ИЗ ФОТО (референс Model Photography) -->
-<section class="ring-sec" id="dirs">
-  <div class="wrap ring-grid">
-    <div class="ring-txt">
-      <h2 class="d h2 rvh"><span class="ln"><span>Направления</span></span><span class="ln"><span class="o">занятий</span></span></h2>
-      <p class="rv">Пять форматов – от развивающих занятий до книжного клуба для родителей. Прокрутите, чтобы повернуть кольцо.</p>
-      <span class="chip rv">индивидуальный и групповой формат</span>
-    </div>
-    <div class="ring-wrap" id="ring">
-      <svg viewBox="0 0 800 1000" aria-hidden="true"><circle cx="150" cy="500" r="255" fill="#f1e8d6"/><text x="150" y="520" text-anchor="middle" font-family="Unbounded" font-weight="800" font-size="170" fill="#245e29">5</text><text x="150" y="590" text-anchor="middle" font-family="Unbounded" font-weight="700" font-size="30" fill="#c35230">ФОРМАТОВ</text><g id="ringg"></g></svg>
-    </div>
-  </div>
-</section>
-
-<!-- НАПРАВЛЕНИЯ: карточки с веером -->
-<section class="dirs">
-  <div class="wrap">
     <div class="stack">
       <article class="card">
         <div><span class="num">01 / 05</span><h3>Развивающие занятия</h3><p>Занятия проходят в игровой форме, чтобы обучение было лёгким и интересным. Ребёнок тренирует внимание, память и мышление, развивает речь, воображение и физическую активность. Каждое упражнение превращается в увлекательное приключение, где можно радоваться результатам и гордиться своими успехами.</p><a class="more" href="https://t.me/yulia_resh" target="_blank" rel="noopener">Записаться →</a></div>
-        <div class="fan"><figure style="--a:-26deg"><img src="img/p00-480.webp" srcset="img/p00-480.webp 480w, img/p00-960.webp 706w" sizes="25vw" width="480" height="405" alt="" decoding="async" loading="lazy"></figure><figure style="--a:26deg"><img src="img/p01-480.webp" srcset="img/p01-480.webp 480w, img/p01-960.webp 704w" sizes="25vw" width="480" height="406" alt="" decoding="async" loading="lazy"></figure><figure style="--a:0deg"><img src="img/d1-480.webp" srcset="img/d1-480.webp 480w, img/d1-960.webp 920w" sizes="30vw" width="480" height="292" alt="" decoding="async" loading="lazy"></figure></div>
+        <div class="cm"><div class="frame wide"><img src="img/d1-480.webp" srcset="img/d1-480.webp 480w, img/d1-960.webp 920w" sizes="40vw" width="480" height="292" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p00-480.webp" srcset="img/p00-480.webp 480w, img/p00-960.webp 706w" sizes="20vw" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p01-480.webp" srcset="img/p01-480.webp 480w, img/p01-960.webp 704w" sizes="20vw" width="480" height="406" alt="" decoding="async" loading="lazy"></div></div>
       </article>
       <article class="card">
         <div><span class="num">02 / 05</span><h3>Эмоциональный интеллект</h3><p>Дети учатся замечать и называть свои чувства, понимать эмоции других и находить способы управлять ими. Сказки, игры, творчество и движение помогают освоить этот важный навык. Развитие эмоционального интеллекта становится основой дружбы, уверенности в себе и гармоничных отношений с окружающими.</p><a class="more" href="https://t.me/yulia_resh" target="_blank" rel="noopener">Записаться →</a></div>
-        <div class="fan"><figure style="--a:-26deg"><img src="img/p04-480.webp" srcset="img/p04-480.webp 480w, img/p04-960.webp 706w" sizes="25vw" width="480" height="405" alt="" decoding="async" loading="lazy"></figure><figure style="--a:26deg"><img src="img/p05-480.webp" srcset="img/p05-480.webp 480w, img/p05-960.webp 704w" sizes="25vw" width="480" height="406" alt="" decoding="async" loading="lazy"></figure><figure style="--a:0deg"><img src="img/d2-480.webp" srcset="img/d2-480.webp 480w, img/d2-960.webp 920w" sizes="30vw" width="480" height="285" alt="" decoding="async" loading="lazy"></figure></div>
+        <div class="cm"><div class="frame wide"><img src="img/d2-480.webp" srcset="img/d2-480.webp 480w, img/d2-960.webp 920w" sizes="40vw" width="480" height="285" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p04-480.webp" srcset="img/p04-480.webp 480w, img/p04-960.webp 706w" sizes="20vw" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p05-480.webp" srcset="img/p05-480.webp 480w, img/p05-960.webp 704w" sizes="20vw" width="480" height="406" alt="" decoding="async" loading="lazy"></div></div>
       </article>
       <article class="card">
         <div><span class="num">03 / 05</span><h3>Клуб настольных игр</h3><p>Настольные игры развивают внимание, логику и стратегическое мышление, учат усидчивости и терпению. В процессе дети учатся работать в команде: радоваться победам и спокойно относиться к поражениям. Настоящая ценность клуба – это новые знания, навыки и радость общения.</p><a class="more" href="https://t.me/yulia_resh" target="_blank" rel="noopener">Записаться →</a></div>
-        <div class="fan"><figure style="--a:-26deg"><img src="img/p06-480.webp" srcset="img/p06-480.webp 480w, img/p06-960.webp 706w" sizes="25vw" width="480" height="405" alt="" decoding="async" loading="lazy"></figure><figure style="--a:26deg"><img src="img/p07-480.webp" srcset="img/p07-480.webp 480w, img/p07-960.webp 704w" sizes="25vw" width="480" height="406" alt="" decoding="async" loading="lazy"></figure><figure style="--a:0deg"><img src="img/d3-480.webp" srcset="img/d3-480.webp 480w, img/d3-960.webp 920w" sizes="30vw" width="480" height="290" alt="" decoding="async" loading="lazy"></figure></div>
+        <div class="cm"><div class="frame wide"><img src="img/d3-480.webp" srcset="img/d3-480.webp 480w, img/d3-960.webp 920w" sizes="40vw" width="480" height="290" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p06-480.webp" srcset="img/p06-480.webp 480w, img/p06-960.webp 706w" sizes="20vw" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p07-480.webp" srcset="img/p07-480.webp 480w, img/p07-960.webp 704w" sizes="20vw" width="480" height="406" alt="" decoding="async" loading="lazy"></div></div>
       </article>
       <article class="card">
         <div><span class="num">04 / 05</span><h3>Творческие мастер-классы</h3><p>На мастер-классах дети рисуют, лепят, конструируют и создают поделки из разных материалов. Это помогает развивать воображение, креативность и уверенность в собственных идеях. Занятия формируют терпение, самостоятельность и умение видеть красоту в самых простых вещах.</p><a class="more" href="https://t.me/yulia_resh" target="_blank" rel="noopener">Записаться →</a></div>
-        <div class="fan"><figure style="--a:-26deg"><img src="img/p08-480.webp" srcset="img/p08-480.webp 480w, img/p08-960.webp 706w" sizes="25vw" width="480" height="405" alt="" decoding="async" loading="lazy"></figure><figure style="--a:26deg"><img src="img/p10-480.webp" srcset="img/p10-480.webp 480w, img/p10-960.webp 706w" sizes="25vw" width="480" height="405" alt="" decoding="async" loading="lazy"></figure><figure style="--a:0deg"><img src="img/d4-480.webp" srcset="img/d4-480.webp 480w, img/d4-960.webp 920w" sizes="30vw" width="480" height="292" alt="" decoding="async" loading="lazy"></figure></div>
+        <div class="cm"><div class="frame wide"><img src="img/d4-480.webp" srcset="img/d4-480.webp 480w, img/d4-960.webp 920w" sizes="40vw" width="480" height="292" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p08-480.webp" srcset="img/p08-480.webp 480w, img/p08-960.webp 706w" sizes="20vw" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p09-480.webp" srcset="img/p09-480.webp 480w, img/p09-960.webp 704w" sizes="20vw" width="480" height="406" alt="" decoding="async" loading="lazy"></div></div>
       </article>
       <article class="card">
         <div><span class="num">05 / 05</span><h3>Книжный клуб для родителей</h3><p>Клуб помогает находить ответы на вопросы воспитания и чувствовать поддержку. Участники читают и обсуждают книги о детях, делятся опытом, знакомятся с новыми подходами и идеями. Это пространство доверия и вдохновения, где родители растут вместе со своими детьми.</p><a class="more" href="https://t.me/yulia_resh" target="_blank" rel="noopener">Записаться →</a></div>
-        <div class="fan"><figure style="--a:-26deg"><img src="img/p11-480.webp" srcset="img/p11-480.webp 480w, img/p11-960.webp 704w" sizes="25vw" width="480" height="406" alt="" decoding="async" loading="lazy"></figure><figure style="--a:26deg"><img src="img/books-480.webp" srcset="img/books-480.webp 480w, img/books-960.webp 960w" sizes="25vw" width="480" height="370" alt="" decoding="async" loading="lazy"></figure><figure style="--a:0deg"><img src="img/d5-480.webp" srcset="img/d5-480.webp 480w, img/d5-960.webp 920w" sizes="30vw" width="480" height="286" alt="" decoding="async" loading="lazy"></figure></div>
+        <div class="cm"><div class="frame wide"><img src="img/d5-480.webp" srcset="img/d5-480.webp 480w, img/d5-960.webp 920w" sizes="40vw" width="480" height="286" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p10-480.webp" srcset="img/p10-480.webp 480w, img/p10-960.webp 706w" sizes="20vw" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p11-480.webp" srcset="img/p11-480.webp 480w, img/p11-960.webp 704w" sizes="20vw" width="480" height="406" alt="" decoding="async" loading="lazy"></div></div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ОНЛАЙН – новый блок -->
-<section class="online" id="online">
-  <div class="wrap online-grid">
-    <div>
-      <span class="new rv">новый блок</span>
-      <h2 class="d h2 rvh"><span class="ln"><span>Занятия <span class="o">онлайн</span></span></span><span class="ln"><span>из любой</span></span><span class="ln"><span>страны</span></span></h2>
-      <div class="globe rv">
-        <svg viewBox="0 0 200 200" id="globe">
-          <defs><clipPath id="gc"><circle cx="100" cy="100" r="80"/></clipPath></defs>
-          <circle cx="100" cy="100" r="80" fill="#2655a5"/>
-          <g clip-path="url(#gc)" fill="none" stroke="#f1e8d6" stroke-opacity=".35" stroke-width="1.2" id="mer"></g>
-          <circle cx="100" cy="100" r="80" fill="none" stroke="#f1e8d6" stroke-opacity=".5" stroke-width="1.5"/>
-          <g id="dots"></g>
-          <g transform="rotate(-18 100 100)"><ellipse cx="100" cy="100" rx="96" ry="30" fill="none" stroke="#fb9502" stroke-width="2.5" stroke-dasharray="6 8"><animateTransform attributeName="transform" type="rotate" from="0 100 100" to="360 100 100" dur="40s" repeatCount="indefinite"/></ellipse></g>
-        </svg>
-      </div>
-    </div>
-    <div class="steps">
-      <div class="step rv"><b>01</b><div><h4>Напишите в мессенджер</h4><p>Telegram или WhatsApp – расскажите о ребёнке и о том, что сейчас волнует.</p></div></div>
-      <div class="step rv"><b>02</b><div><h4>Знакомство</h4><p>Подберём формат: индивидуально или в группе, удобное время с учётом часового пояса.</p></div></div>
-      <div class="step rv"><b>03</b><div><h4>Занятия по видеосвязи</h4><p>Игры, упражнения и практики в спокойном темпе. Родители получают обратную связь после встреч.</p></div></div>
-      <div class="step rv"><b>04</b><div><h4>Сайт работает везде</h4><p>Страница быстро открывается из-за границы – записаться можно в пару касаний.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ИЗДАНИЯ -->
-<section class="panel clipin" id="books">
-  <div class="wrap books">
-    <div class="book-stage" id="bstage">
-      <i class="bray" style="--a:-56deg;background:var(--orange)"></i><i class="bray" style="--a:-34deg;background:var(--purple);transition-delay:.08s"></i><i class="bray" style="--a:-12deg;background:var(--blue);transition-delay:.16s"></i><i class="bray" style="--a:12deg;background:var(--terra);transition-delay:.24s"></i><i class="bray" style="--a:34deg;background:var(--green);transition-delay:.32s"></i><i class="bray" style="--a:56deg;background:var(--coral);transition-delay:.4s"></i>
-      <figure><img src="img/books-480.webp" srcset="img/books-480.webp 480w, img/books-960.webp 960w" sizes="45vw" width="480" height="370" alt="" decoding="async" loading="lazy"></figure>
-      <span class="sticker">автор и редактор</span>
-    </div>
-    <div>
-      <h2 class="d h2 rvh"><span class="ln"><span>Мои</span></span><span class="ln"><span class="t">издания</span></span></h2>
-      <p class="rv">Я являюсь автором-составителем и редактором развивающих материалов, книг и игр для детских книжных издательств.</p>
-      <a class="btn rv" href="books.html" data-page>Все издания →</a>
-    </div>
-  </div>
-</section>
-
-<!-- ОБРАЗОВАНИЕ -->
-<section style="padding:120px 0 20px" id="edu" class="lazy-sec">
+<!-- 6. ОБРАЗОВАНИЕ -->
+<section style="padding:110px 0 20px" id="edu" class="lazy-sec">
   <div class="wrap">
     <h2 class="d h2 rvh"><span class="ln"><span>Образо<span class="o">вание</span></span></span></h2>
     <div class="edu">
-      <div class="ed rv" style="background:var(--cream);color:var(--ink)"><span class="y" data-count="2019">2019</span><p>ФГБОУ ВО «Марийский государственный университет». Психолого-педагогическое образование (оконченное высшее)</p></div>
-      <div class="ed rv" style="background:var(--coral);color:var(--green-dd)"><span class="y" data-count="2021">2021</span><p>Дополнительная профессиональная программа повышения квалификации «Оказание первой медицинской помощи детям. Охрана здоровья», Уральский институт повышения квалификации</p></div>
-      <div class="ed rv" style="background:var(--blue)"><span class="y" data-count="2024">2024</span><p>Обучение в академии Ш. А. Амонашвили «Основы детской психологии и гуманной педагогики»</p></div>
-      <div class="ed rv" style="background:var(--purple)"><span class="y" data-count="2025">2025</span><p>Дополнительная профессиональная программа повышения квалификации «Нейропсихология детского возраста»</p></div>
+      <div class="ed rv" style="background:var(--paper)"><span class="y" data-count="2019">2019</span><p>ФГБОУ ВО «Марийский государственный университет», психолого-педагогическое образование (оконченное высшее)</p></div>
+      <div class="ed rv" style="background:var(--coral)"><span class="y" data-count="2024">2024</span><p>Обучение в академии Ш. А. Амонашвили «Основы детской психологии и гуманной педагогики»</p></div>
+      <div class="ed rv" style="background:var(--blue);color:#fff"><span class="y" data-count="2025">2025</span><p>Дополнительная профессиональная программа повышения квалификации «Нейропсихология детского возраста»</p></div>
+      <div class="ed rv" style="background:var(--purple);color:#fff"><span class="y" data-count="2026">2026</span><p>Дополнительная профессиональная программа повышения квалификации «Педагогический дизайн учебного курса», Сколково образование</p></div>
     </div>
   </div>
 </section>
 
-<!-- ГАЛЕРЕЯ -->
+<!-- галерея -->
 <section class="gal lazy-sec" aria-label="Фото с занятий">
   <div class="track" id="track">
-    <figure><img src="img/p00-480.webp" srcset="img/p00-480.webp 480w, img/p00-960.webp 706w" sizes="330px" width="480" height="405" alt="" decoding="async" loading="lazy"></figure><figure><img src="img/p03-480.webp" srcset="img/p03-480.webp 480w, img/p03-960.webp 704w" sizes="330px" width="480" height="406" alt="" decoding="async" loading="lazy"></figure><figure><img src="img/p06-480.webp" srcset="img/p06-480.webp 480w, img/p06-960.webp 706w" sizes="330px" width="480" height="405" alt="" decoding="async" loading="lazy"></figure><figure><img src="img/p09-480.webp" srcset="img/p09-480.webp 480w, img/p09-960.webp 704w" sizes="330px" width="480" height="406" alt="" decoding="async" loading="lazy"></figure><figure><img src="img/d4-480.webp" srcset="img/d4-480.webp 480w, img/d4-960.webp 920w" sizes="330px" width="480" height="292" alt="" decoding="async" loading="lazy"></figure><figure><img src="img/p07-480.webp" srcset="img/p07-480.webp 480w, img/p07-960.webp 704w" sizes="330px" width="480" height="406" alt="" decoding="async" loading="lazy"></figure><figure><img src="img/p10-480.webp" srcset="img/p10-480.webp 480w, img/p10-960.webp 706w" sizes="330px" width="480" height="405" alt="" decoding="async" loading="lazy"></figure><figure><img src="img/p01-480.webp" srcset="img/p01-480.webp 480w, img/p01-960.webp 704w" sizes="330px" width="480" height="406" alt="" decoding="async" loading="lazy"></figure>
+    <div class="frame"><img src="img/p00-480.webp" srcset="img/p00-480.webp 480w, img/p00-960.webp 706w" sizes="300px" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/d3-480.webp" srcset="img/d3-480.webp 480w, img/d3-960.webp 920w" sizes="300px" width="480" height="290" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p03-480.webp" srcset="img/p03-480.webp 480w, img/p03-960.webp 704w" sizes="300px" width="480" height="406" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p06-480.webp" srcset="img/p06-480.webp 480w, img/p06-960.webp 706w" sizes="300px" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/d4-480.webp" srcset="img/d4-480.webp 480w, img/d4-960.webp 920w" sizes="300px" width="480" height="292" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p09-480.webp" srcset="img/p09-480.webp 480w, img/p09-960.webp 704w" sizes="300px" width="480" height="406" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/p02-480.webp" srcset="img/p02-480.webp 480w, img/p02-960.webp 706w" sizes="300px" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="frame"><img src="img/d2-480.webp" srcset="img/d2-480.webp 480w, img/d2-960.webp 920w" sizes="300px" width="480" height="285" alt="" decoding="async" loading="lazy"></div>
   </div>
 </section>
 
-<!-- КОНТАКТЫ -->
+<!-- 7. КОНТАКТЫ -->
 <section class="contact" id="contact">
   <div class="sunrays"></div>
   <div class="wrap">
     <h2 class="d h2 rvh"><span class="ln"><span>Давайте</span></span><span class="ln"><span class="o">познакомимся</span></span></h2>
-    <p class="rv">Напишите в удобный мессенджер – отвечу и подберём формат занятий.</p>
+    <p class="rv">Напишите в удобный мессенджер – отвечу и подберём формат.</p>
     <div class="msg rv">
       <a href="https://wa.me/79379307655" target="_blank" rel="noopener"><i style="background:#25d366"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></i><span>WhatsApp<small>+7 937 930-76-55</small></span></a>
       <a href="https://t.me/yulia_resh" target="_blank" rel="noopener"><i style="background:#2aabee"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M21.9 4.3 18.7 19c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg></i><span>Telegram<small>@yulia_resh</small></span></a>
     </div>
   </div>
   <div class="foot">
-    <div class="wrap row"><span>Юлия Решетова – педагог-психолог</span><span>Онлайн и очно, индивидуально и в группе</span><span>Демо-концепция для Тильды, 2026</span></div>
+    <div class="wrap row"><span>Юлия Решетова – методолог, автор развивающих книг</span><span>Онлайн и офлайн</span><span>Демо-концепция для Тильды</span></div>
     <div class="word" id="word"></div>
   </div>
 </section>
 
-<div class="demo-note">Демо 2 · лучи и осколки из фото</div>
+<div class="demo-note">Демо · концепция для Тильды</div>
 
 <script>
 (()=>{
 const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const burst=$('#burst'),ln=$('#loadname');
-// 1. Лучевой вход при загрузке
+const burst=$('#burst'),ln=$('#loadname'),stage=$('#stage');
+const ease='cubic-bezier(.65,0,.35,1)';
 function openPage(){
-  if(rm){burst.style.display='none';ln.style.display='none';$('#rays').classList.add('go');return}
+  if(openPage.done)return;openPage.done=1;
+  if(rm){burst.style.display='none';ln.style.display='none';stage.classList.add('go');return}
   ln.animate([{opacity:1},{opacity:0,transform:'scale(.9)'}],{duration:500,delay:250,fill:'forwards',easing:'ease-in'});
-  burst.animate([{clipPath:'circle(150% at 50% 50%)',transform:'rotate(0)'},{clipPath:'circle(0% at 50% 50%)',transform:'rotate(90deg)'}],{duration:1100,delay:350,easing:'cubic-bezier(.65,0,.35,1)',fill:'forwards'}).onfinish=()=>burst.classList.remove('load');
-  setTimeout(()=>$('#rays').classList.add('go'),700);
+  burst.animate([{clipPath:'circle(150% at 50% 50%)',transform:'rotate(0)'},{clipPath:'circle(0% at 50% 50%)',transform:'rotate(90deg)'}],{duration:1100,delay:350,easing:ease,fill:'forwards'});
+  setTimeout(()=>stage.classList.add('go'),700);
+  if(location.hash){const t=document.querySelector(location.hash);if(t)setTimeout(()=>scrollTo({top:t.offsetTop-80,behavior:'instant'}),50)}
 }
 if(document.readyState==='complete')openPage();else addEventListener('load',openPage);
-setTimeout(()=>{if(burst.classList.contains('load')&&!burst.getAnimations().length)openPage()},2500);
-// 2. Лучевой переход между разделами по меню
-$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
-  const t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();
-  if(rm){t.scrollIntoView();return}
-  const x=e.clientX||innerWidth/2,y=e.clientY||innerHeight/2,px=(x+innerWidth*.3)/(innerWidth*1.6)*100,py=(y+innerHeight*.3)/(innerHeight*1.6)*100;
-  burst.animate([{clipPath:`circle(0% at ${px}% ${py}%)`,transform:'rotate(0)'},{clipPath:`circle(150% at ${px}% ${py}%)`,transform:'rotate(-60deg)'}],{duration:650,easing:'cubic-bezier(.65,0,.35,1)',fill:'forwards'}).onfinish=()=>{
-    scrollTo({top:t.getBoundingClientRect().top+scrollY-(t.id==='top'?0:80),behavior:'instant'});
-    burst.animate([{clipPath:'circle(150% at 50% 50%)',transform:'rotate(-60deg)'},{clipPath:'circle(0% at 50% 50%)',transform:'rotate(30deg)'}],{duration:750,easing:'cubic-bezier(.65,0,.35,1)',fill:'forwards'});
-  };
-}));
-// 3. Кольцо из фото-осколков
-const ringImgs=['d1','p02','d2','p06','d3','p08','d4','p11','d5'];
-const g=$('#ringg'),cx=150,cy=500,r1=290,r2=610,N=ringImgs.length,span=118,gap=2.2;
-const P=(a,r)=>[cx+r*Math.cos(a*Math.PI/180),cy+r*Math.sin(a*Math.PI/180)];
-let html='';
-ringImgs.forEach((n,i)=>{
-  const a1=-span/2+i*(span/N)+gap/2,a2=a1+span/N-gap;
-  const [x1,y1]=P(a1,r2),[x2,y2]=P(a2,r2),[x3,y3]=P(a2,r1),[x4,y4]=P(a1,r1);
-  const pts=[P(a1,r1),P(a1,r2),P(a2,r1),P(a2,r2)],xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
-  const bx=Math.min(...xs)-20,by=Math.min(...ys)-20,bw=Math.max(...xs)-bx+40,bh=Math.max(...ys)-by+40;
-  html+=`<clipPath id="s${i}"><path d="M${x1} ${y1} A${r2} ${r2} 0 0 1 ${x2} ${y2} L${x3} ${y3} A${r1} ${r1} 0 0 0 ${x4} ${y4}Z"/></clipPath><g class="sec" style="transition-delay:${i*70}ms"><image data-href="img/${n}-960.webp" x="${bx}" y="${by}" width="${bw}" height="${bh}" preserveAspectRatio="xMidYMid slice" clip-path="url(#s${i})"/></g>`;
-});
-g.innerHTML=html;
-// 4. Наблюдатель появлений
+setTimeout(openPage,2500);
+function cover(x,y,cb){const px=(x+innerWidth*.3)/(innerWidth*1.6)*100,py=(y+innerHeight*.3)/(innerHeight*1.6)*100;burst.animate([{clipPath:`circle(0% at ${px}% ${py}%)`,transform:'rotate(0)'},{clipPath:`circle(150% at ${px}% ${py}%)`,transform:'rotate(-60deg)'}],{duration:650,easing:ease,fill:'forwards'}).onfinish=cb}
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();if(rm){t.scrollIntoView();return}
+  cover(e.clientX||innerWidth/2,e.clientY||innerHeight/2,()=>{scrollTo({top:t.getBoundingClientRect().top+scrollY-(t.id==='top'?0:80),behavior:'instant'});burst.animate([{clipPath:'circle(150% at 50% 50%)',transform:'rotate(-60deg)'},{clipPath:'circle(0% at 50% 50%)',transform:'rotate(30deg)'}],{duration:750,easing:ease,fill:'forwards'})})}));
+$$('a[data-page]').forEach(a=>a.addEventListener('click',e=>{if(rm)return;e.preventDefault();cover(e.clientX||innerWidth/2,e.clientY||innerHeight/2,()=>location.href=a.href)}));
+addEventListener('pageshow',e=>{if(e.persisted)burst.getAnimations().forEach(x=>x.cancel())});
+// кольцо направлений: цветные сегменты с подписями
+const names=['Развивающие занятия','Эмоциональный интеллект','Клуб настольных игр','Мастер-классы','Книжный клуб'],cols=['#fb9502','#2655a5','#c35230','#5d34a0','#ff8562'];
+const g=$('#ringg'),C=200,R1=100,R2=196,gap=3;let h='';
+const P=(a,r)=>[C+r*Math.cos((a-90)*Math.PI/180),C+r*Math.sin((a-90)*Math.PI/180)];
+names.forEach((n,i)=>{const a1=i*72+gap/2,a2=a1+72-gap;const [x1,y1]=P(a1,R2),[x2,y2]=P(a2,R2),[x3,y3]=P(a2,R1),[x4,y4]=P(a1,R1);
+  const am=(a1+a2)/2,[tx,ty]=P(am,148);let rot=am;if(am>90&&am<270)rot+=180;
+  const words=n.split(' ');const lines=words.length>1?[words[0],words.slice(1).join(' ')]:[n];
+  h+=`<g class="sg" style="transition-delay:${i*90}ms"><path d="M${x1} ${y1} A${R2} ${R2} 0 0 1 ${x2} ${y2} L${x3} ${y3} A${R1} ${R1} 0 0 0 ${x4} ${y4}Z" fill="${cols[i]}"/><text transform="translate(${tx} ${ty}) rotate(${rot})" text-anchor="middle" style="font-size:11px">${lines.map((l,k)=>`<tspan x="0" dy="${k?13:(lines.length>1?-3:4)}">${l}</tspan>`).join('')}</text></g>`});
+g.innerHTML=h;
+// интро по словам
+const say=$('#say');function wrapWords(node){[...node.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w.trim()){f.appendChild(document.createTextNode(w));return}const s=document.createElement('span');s.className='w';s.textContent=w;f.appendChild(s)});c.replaceWith(f)}else wrapWords(c)})}
+wrapWords(say);const words=$$('#say .w');
+// появления
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;
   if(el.classList.contains('rv')){const sib=[...el.parentElement.children].filter(c=>c.classList.contains('rv'));el.style.transitionDelay=(Math.max(0,sib.indexOf(el))*90)+'ms'}
-  if(el.id==='ring')el.querySelectorAll('image').forEach(im=>im.setAttribute('href',im.dataset.href));
+  if(el.id==='chips')el.querySelectorAll('.chip').forEach((c,i)=>c.style.transitionDelay=i*70+'ms');
   el.classList.add('in');el.querySelectorAll('[data-count]').forEach(count);if(el.dataset.count)count(el);io.unobserve(el)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
-const ringIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('image').forEach(im=>im.setAttribute('href',im.dataset.href));ringIO.disconnect()}}),{rootMargin:'600px'});ringIO.observe($('#ring'));
-setTimeout(()=>$$('.rv,.rvh,.cut,.word,.card,#ring,#bstage,.stats').forEach(el=>io.observe(el)),rm?0:900);
-function count(el){if(el._c||rm)return;el._c=1;const to=+el.dataset.count,from=to>1000?to-25:0,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1700),e=1-Math.pow(1-p,4);el.textContent=Math.round(from+(to-from)*e);if(p<1)requestAnimationFrame(f)})(t0)}
-// футер-слово
+setTimeout(()=>$$('.rv,.rvh,.reveal,.word,#chips,#path,#bstage,#ring,.ed').forEach(el=>io.observe(el)),rm?0:900);
+function count(el){if(el._c||rm)return;el._c=1;const to=+el.dataset.count,from=to-25,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1700),e=1-Math.pow(1-p,4);el.textContent=Math.round(from+(to-from)*e);if(p<1)requestAnimationFrame(f)})(t0)}
 const w=$('#word');[...'Решетова'].forEach((ch,i)=>{const s=document.createElement('span');s.textContent=ch;s.style.transitionDelay=i*60+'ms';w.appendChild(s)});
-// 5. Скролл: стопка карточек, раскрытие панелей, поворот кольца, лента
-const hdr=$('#hdr'),cards=$$('.card'),panels=$$('.clipin'),ring=$('#ringg'),rbt=$('#rbt'),rays=$('#rays');let ly=0,tick=0;
-function frame(){tick=0;const y=scrollY,vh=innerHeight;
-  hdr.classList.toggle('hide',y>ly&&y>400);ly=y;if(rm)return;
-  cards.forEach((c,i)=>{const n=cards[i+1];if(!n)return;const r=n.getBoundingClientRect();const p=Math.min(1,Math.max(0,1-(r.top-110)/(vh*.8)));c.style.transform=p?`scale(${1-p*.06}) translateY(${-p*14}px)`:'';c.style.filter=p?`brightness(${1-p*.18})`:''});
+// скролл
+const hdr=$('#hdr'),cards=$$('.card'),panels=$$('.clipin'),ringg=$('#ringg');let ly=0,tick=0;
+function frame(){tick=0;const y=scrollY,vh=innerHeight;hdr.classList.toggle('hide',y>ly&&y>400);ly=y;if(rm)return;
+  const sr=say.getBoundingClientRect();const pr=Math.min(1,Math.max(0,(vh*.85-sr.top)/(sr.height+vh*.35)));const k=Math.round(pr*words.length);words.forEach((wd,i)=>wd.classList.toggle('on',i<k));
+  cards.forEach((c,i)=>{const n=cards[i+1];if(!n)return;const r=n.getBoundingClientRect();const p=Math.min(1,Math.max(0,1-(r.top-110)/(vh*.8)));c.style.transform=p?`scale(${1-p*.06}) translateY(${-p*14}px)`:'';c.style.filter=p?`brightness(${1-p*.15})`:''});
   panels.forEach(pn=>{const r=pn.getBoundingClientRect();const p=Math.min(1,Math.max(0,(vh-r.top)/(vh*.7)));const ins=(1-p)*(innerWidth<700?3:7);pn.style.clipPath=`inset(0 ${ins}% round ${44+ins*6}px)`});
-  const rr=$('#ring').getBoundingClientRect();ring.style.transform=`rotate(${((rr.top+rr.height/2)-vh/2)*-0.025}deg)`;ring.style.transformOrigin='150px 500px';
-  if(rbt)rbt.setAttribute('startOffset',(-(y*.35)%1400)+'');
-  if(y<vh)rays.style.transform=`translateY(${y*.12}px) rotate(${y*-.01}deg)`;
+  const rr=$('#ring').getBoundingClientRect();ringg.style.transform=`rotate(${(rr.top-vh/2)*-0.08}deg)`;ringg.style.transformOrigin='200px 200px';
+  if(y<vh)stage.style.transform=`translateY(${y*.1}px)`;
 }
 addEventListener('scroll',()=>{if(!tick){tick=1;requestAnimationFrame(frame)}},{passive:true});frame();
-// 6. Мышь: лучи следуют, наклон карточек
-if(!rm&&matchMedia('(pointer:fine)').matches){
-  const rs=$$('.ray');addEventListener('mousemove',e=>{const x=e.clientX/innerWidth-.5;if(!rays.classList.contains('go'))return;rs.forEach(r=>{r.style.transform=`rotate(calc(var(--a) + ${x*6}deg)) scaleY(1)`;r.style.transitionDuration='.6s'})},{passive:true});
-  $$('.tilt').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*14}deg) rotateX(${-y*14}deg)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
-}
-// бегущая лента и глобус
+if(!rm&&matchMedia('(pointer:fine)').matches){const rs=$$('.sray');addEventListener('mousemove',e=>{if(!stage.classList.contains('go'))return;const x=e.clientX/innerWidth-.5;rs.forEach(r=>{r.style.transitionDuration='.6s';r.style.transform=`rotate(calc(var(--a) + ${x*6}deg)) scaleY(1)`})},{passive:true})}
 const tr=$('#track');tr.innerHTML+=tr.innerHTML;
-const mer=$('#mer');let s='';for(let i=1;i<6;i++)s+=`<ellipse cx="100" cy="100" rx="${(80*Math.cos(i*Math.PI/12)).toFixed(1)}" ry="80"/>`;for(let j=-2;j<=2;j++){const yy=100+j*28,hw=Math.sqrt(6400-(j*28)**2);s+=`<line x1="${100-hw}" x2="${100+hw}" y1="${yy}" y2="${yy}"/>`}mer.innerHTML=s;
-[[70,62],[122,74],[96,118],[140,112],[60,108],[110,148]].forEach(([x,y],i)=>{$('#dots').innerHTML+=`<circle cx="${x}" cy="${y}" r="4" fill="#fb9502"><animate attributeName="r" values="3;7;3" dur="2.4s" begin="${i*.4}s" repeatCount="indefinite"/></circle>`});
-// 7. Переход на другую страницу (как кнопки в таплинке)
-$$('a[data-page]').forEach(a=>a.addEventListener('click',e=>{if(rm)return;e.preventDefault();burst.animate([{clipPath:'circle(0% at 50% 50%)',transform:'rotate(0)'},{clipPath:'circle(150% at 50% 50%)',transform:'rotate(-60deg)'}],{duration:650,easing:'cubic-bezier(.65,0,.35,1)',fill:'forwards'}).onfinish=()=>location.href=a.href}));
-addEventListener('pageshow',e=>{if(e.persisted){burst.getAnimations().forEach(a=>a.cancel())}});
 })();
 </script>
 </body>
